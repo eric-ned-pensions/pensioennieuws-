@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Agenda Pensioennieuws</title>
+<script src="/assets/site.js" defer></script>
+<style>
+body{margin:0;background:#ECE7DB;font-family:Arial,Helvetica,sans-serif;color:#3A4A63;}
+.wrap{max-width:720px;margin:0 auto;background:#FBFAF6;min-height:100vh;}
+.head{background:#0C2340;border-top:6px solid #E3A82B;border-bottom:6px solid #E3A82B;padding:22px 26px;}
+.kick{color:#E3A82B;font-size:12px;font-weight:bold;letter-spacing:1px;}
+.h1{color:#fff;font-size:24px;font-weight:bold;margin-top:6px;}
+.sub{color:#9FB6D2;font-size:14px;margin-top:4px;}
+.main{padding:8px 26px 30px 26px;font-size:14px;line-height:1.5;}
+.nav{font-size:13px;margin:10px 0 0 0;}
+.nav a{color:#2F6DA6;margin-right:14px;}
+.filters{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 4px 0;}
+.chip{border:1px solid #CFC7B4;background:#fff;color:#3A4A63;border-radius:999px;padding:5px 11px;font-size:12px;cursor:pointer;font-family:inherit;}
+.chip.on{background:#0C2340;border-color:#0C2340;color:#fff;}
+h2{color:#0C2340;border-bottom:2px solid #E3A82B;padding-bottom:4px;font-size:16px;margin:22px 0 8px 0;text-transform:uppercase;letter-spacing:.5px;}
+.ev{display:flex;gap:12px;background:#fff;border:1px solid #E4DED0;border-radius:8px;padding:10px 12px;margin:8px 0;}
+.ev.deadline{border-color:#E3A82B;box-shadow:inset 4px 0 0 #E3A82B;}
+.date{flex:0 0 54px;height:54px;border-radius:6px;background:#0C2340;color:#fff;text-align:center;display:flex;flex-direction:column;justify-content:center;}
+.ev.deadline .date{background:#E3A82B;color:#0C2340;}
+.date .d{font-size:20px;font-weight:bold;line-height:1;}
+.date .m{font-size:11px;text-transform:lowercase;margin-top:3px;}
+.date .y{font-size:10px;opacity:.8;}
+.body{flex:1;min-width:0;}
+.t{color:#0C2340;font-weight:bold;}
+.lab{font-size:12px;color:#B67E12;margin-top:1px;}
+.note{font-size:13px;margin-top:3px;}
+.links{font-size:12px;margin-top:4px;}
+.links a,.links button{color:#2F6DA6;margin-right:12px;background:none;border:0;padding:0;font:inherit;cursor:pointer;text-decoration:underline;}
+.all{display:block;width:100%;margin:18px 0 6px 0;padding:11px;border:0;border-radius:8px;background:#0C2340;color:#fff;font-size:14px;font-weight:bold;cursor:pointer;font-family:inherit;}
+details summary{cursor:pointer;color:#2F6DA6;font-size:13px;margin-top:18px;}
+.small{font-size:12px;color:#6B7A90;}
+.foot{background:#0C2340;height:6px;border-top:4px solid #E3A82B;}
+</style></head>
+<body>
+<div class="wrap">
+<div class="head">
+<div class="kick">DATA UIT HET NIEUWS</div>
+<div class="h1">Agenda</div>
+<div class="sub">Deadlines, ingangsdata en geplande publicaties uit Pensioennieuws</div>
+</div>
+<div class="main">
+<p class="nav"><a href="/">Archief</a><a href="/zoeken/">Zoeken</a></p>
+<div class="filters" id="filters"></div>
+<div id="list"><p class="small">Agenda wordt geladen.</p></div>
+<button class="all" id="all" type="button">Alle komende data in mijn agenda (.ics)</button>
+<div id="past"></div>
+<p class="small" id="upd"></p>
+<p class="small">De agenda wordt wekelijks bijgewerkt met data uit de edities. Een ingangsdatum of planning kan nog wijzigen, de bron en de editie geven de actuele stand.</p>
+</div>
+<div class="foot"></div>
+</div>
+<script>
+(function () {
+  "use strict";
+  var MONTHS = ["januari","februari","maart","april","mei","juni","juli","augustus","september","oktober","november","december"];
+  var MSHORT = ["jan","feb","mrt","apr","mei","jun","jul","aug","sep","okt","nov","dec"];
+  var TYPES = { deadline: "Deadline", ingang: "Ingangsdatum", publicatie: "Publicatie", peildatum: "Peildatum", uitvoering: "Uitvoering" };
+  var DATA = [], FILTER = "";
+  function esc(s) { return (s || "").replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+  function pd(s) { var p = s.split("-"); return new Date(+p[0], +p[1] - 1, +p[2]); }
+  function today() { var d = new Date(); return new Date(d.getFullYear(), d.getMonth(), d.getDate()); }
+  function weekLabel(ed) { var m = (ed || "").match(/\/(\d{4})\/week-(\d{2})\//); return m ? "week " + (+m[2]) + " " + m[1] : ""; }
+
+  function card(e) {
+    var d = pd(e.date);
+    var links = [];
+    if (e.edition) links.push('<a href="' + esc(e.edition) + (e.item ? "#" + esc(e.item) : "") + '">Lees in editie ' + esc(weekLabel(e.edition)) + "</a>");
+    if (e.source && e.source.href) links.push('<a href="' + esc(e.source.href) + '" target="_blank" rel="noopener">Bron: ' + esc(e.source.text) + "</a>");
+    links.push('<button type="button" data-ics="' + DATA.indexOf(e) + '">In mijn agenda</button>');
+    return '<div class="ev ' + esc(e.type) + '"><div class="date"><div class="d">' + d.getDate() + '</div><div class="m">' + MSHORT[d.getMonth()] + '</div>' +
+      (d.getFullYear() !== today().getFullYear() ? '<div class="y">' + d.getFullYear() + "</div>" : "") + '</div><div class="body"><div class="t">' + esc(e.title) + '</div>' +
+      '<div class="lab">' + esc(TYPES[e.type] || e.type) + " | " + esc(e.category) + "</div>" +
+      (e.note ? '<div class="note">' + esc(e.note) + "</div>" : "") + '<div class="links">' + links.join("") + "</div></div></div>";
+  }
+
+  function render() {
+    var now = today();
+    var list = DATA.filter(function (e) { return !FILTER || e.category === FILTER; });
+    var up = list.filter(function (e) { return pd(e.date) >= now; });
+    var past = list.filter(function (e) { return pd(e.date) < now; }).reverse();
+    var html = "", cur = "";
+    up.forEach(function (e) {
+      var d = pd(e.date), key = MONTHS[d.getMonth()] + " " + d.getFullYear();
+      if (key !== cur) { html += "<h2>" + key + "</h2>"; cur = key; }
+      html += card(e);
+    });
+    document.getElementById("list").innerHTML = html || '<p class="small">Geen komende data in deze selectie.</p>';
+    document.getElementById("past").innerHTML = past.length ? "<details><summary>Verstreken data (" + past.length + ")</summary>" + past.map(card).join("") + "</details>" : "";
+    document.getElementById("all").style.display = up.length ? "" : "none";
+  }
+
+  function filters() {
+    var cats = [];
+    DATA.forEach(function (e) { if (cats.indexOf(e.category) === -1) cats.push(e.category); });
+    var box = document.getElementById("filters");
+    box.innerHTML = ['<button type="button" class="chip on" data-c="">Alles</button>'].concat(cats.map(function (c) {
+      return '<button type="button" class="chip" data-c="' + esc(c) + '">' + esc(c) + "</button>";
+    })).join("");
+    box.addEventListener("click", function (ev) {
+      var b = ev.target.closest(".chip"); if (!b) return;
+      FILTER = b.getAttribute("data-c");
+      box.querySelectorAll(".chip").forEach(function (x) { x.classList.toggle("on", x === b); });
+      render();
+    });
+  }
+
+  function icsText(list) {
+    function fold(s) { return s.replace(/\\/g, "\\\\").replace(/;/g, "\\;").replace(/,/g, "\\,").replace(/\n/g, "\\n"); }
+    function ymd(d) { return d.getFullYear() + String(d.getMonth() + 1).padStart(2, "0") + String(d.getDate()).padStart(2, "0"); }
+    var stamp = new Date().toISOString().replace(/[-:]/g, "").replace(/\.\d+Z$/, "Z");
+    var lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Pensioennieuws//Agenda//NL", "CALSCALE:GREGORIAN"];
+    list.forEach(function (e) {
+      var d = pd(e.date), n = new Date(d); n.setDate(n.getDate() + 1);
+      var url = e.edition ? location.origin + e.edition + (e.item ? "#" + e.item : "") : (e.source ? e.source.href : "");
+      lines.push("BEGIN:VEVENT", "UID:" + e.date + "-" + window.PN.slug(e.title) + "@pensioennieuws", "DTSTAMP:" + stamp,
+        "DTSTART;VALUE=DATE:" + ymd(d), "DTEND;VALUE=DATE:" + ymd(n), "SUMMARY:" + fold(e.title),
+        "DESCRIPTION:" + fold((e.note || "") + (url ? "\n" + url : "")), url ? "URL:" + url : "", "END:VEVENT");
+    });
+    lines.push("END:VCALENDAR");
+    return lines.filter(Boolean).join("\r\n");
+  }
+  function download(name, text) {
+    var blob = new Blob([text], { type: "text/calendar;charset=utf-8" });
+    var a = document.createElement("a");
+    a.href = URL.createObjectURL(blob); a.download = name;
+    document.body.appendChild(a); a.click();
+    setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 500);
+  }
+  document.addEventListener("click", function (ev) {
+    var b = ev.target.closest("button[data-ics]"); if (!b) return;
+    var e = DATA[+b.getAttribute("data-ics")];
+    download("pensioennieuws-" + e.date + ".ics", icsText([e]));
+  });
+  document.getElementById("all").addEventListener("click", function () {
+    var now = today();
+    download("pensioennieuws-agenda.ics", icsText(DATA.filter(function (e) { return pd(e.date) >= now && (!FILTER || e.category === FILTER); })));
+  });
+
+  function whenPN(cb) { if (window.PN) cb(); else setTimeout(function () { whenPN(cb); }, 20); }
+  fetch("/agenda/agenda.json", { cache: "no-cache" }).then(function (r) { return r.json(); }).then(function (j) {
+    DATA = (j.items || []).slice().sort(function (a, b) { return a.date < b.date ? -1 : a.date > b.date ? 1 : 0; });
+    if (j.bijgewerkt) { var d = pd(j.bijgewerkt); document.getElementById("upd").textContent = "Laatst bijgewerkt op " + d.getDate() + " " + MONTHS[d.getMonth()] + " " + d.getFullYear() + "."; }
+    whenPN(function () { filters(); render(); });
+  }).catch(function () {
+    document.getElementById("list").innerHTML = '<p class="small">De agenda kon niet worden geladen.</p>';
+  });
+})();
+</script>
+</body></html>

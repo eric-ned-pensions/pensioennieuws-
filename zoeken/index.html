@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zoeken in Pensioennieuws</title>
+<script src="/assets/site.js" defer></script>
+<style>
+body{margin:0;background:#ECE7DB;font-family:Arial,Helvetica,sans-serif;color:#3A4A63;}
+.wrap{max-width:720px;margin:0 auto;background:#FBFAF6;min-height:100vh;}
+.head{background:#0C2340;border-top:6px solid #E3A82B;border-bottom:6px solid #E3A82B;padding:22px 26px;}
+.kick{color:#E3A82B;font-size:12px;font-weight:bold;letter-spacing:1px;}
+.h1{color:#fff;font-size:24px;font-weight:bold;margin-top:6px;}
+.sub{color:#9FB6D2;font-size:14px;margin-top:4px;}
+.main{padding:8px 26px 30px 26px;font-size:14px;line-height:1.55;}
+.nav{font-size:13px;margin:10px 0 0 0;}
+.nav a{color:#2F6DA6;margin-right:14px;}
+.controls{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 6px 0;}
+.controls input{flex:1 1 240px;min-width:0;padding:9px 11px;border:1px solid #CFC7B4;border-radius:6px;font-size:15px;font-family:inherit;color:#3A4A63;background:#fff;}
+.controls select{padding:8px;border:1px solid #CFC7B4;border-radius:6px;font-size:13px;font-family:inherit;color:#3A4A63;background:#fff;max-width:100%;}
+.status{font-size:12px;color:#6B7A90;margin:4px 0 12px 0;}
+.res{border-left:3px solid #E4DED0;padding:2px 0 2px 10px;margin:14px 0;}
+.res a.t{color:#0C2340;font-weight:bold;text-decoration:none;}
+.res a.t:hover{text-decoration:underline;}
+.res .m{color:#B67E12;font-size:12px;}
+.res .s{margin-top:2px;}
+.res .src{font-size:12px;margin-top:2px;}
+.res .src a{color:#2F6DA6;}
+mark{background:#F6E7C4;color:inherit;padding:0 1px;}
+.tips{font-size:12px;color:#6B7A90;}
+.foot{background:#0C2340;height:6px;border-top:4px solid #E3A82B;}
+</style></head>
+<body>
+<div class="wrap">
+<div class="head">
+<div class="kick">ZOEKEN</div>
+<div class="h1">Pensioennieuws</div>
+<div class="sub">Zoek in alle edities op onderwerp, fonds, ECLI of Staatscourantnummer</div>
+</div>
+<div class="main">
+<p class="nav"><a href="/">Archief</a><a href="/agenda/">Agenda</a></p>
+<div class="controls">
+<input id="q" type="search" placeholder="Bijvoorbeeld: MITT, vrijwillige voortzetting, ECLI:NL:HR:2026:1905" aria-label="Zoekterm" autocomplete="off">
+<select id="rub" aria-label="Rubriek"><option value="">Alle rubrieken</option></select>
+</div>
+<div class="status" id="status">Edities worden geladen.</div>
+<div id="out"></div>
+<p class="tips">Alle zoekwoorden moeten voorkomen. Zet woorden tussen dubbele aanhalingstekens om op een exacte woordgroep te zoeken, bijvoorbeeld "premievrije voortzetting".</p>
+</div>
+<div class="foot"></div>
+</div>
+<script>
+(function () {
+  "use strict";
+  var ITEMS = [], READY = false;
+  var qEl = document.getElementById("q"), rubEl = document.getElementById("rub");
+  var out = document.getElementById("out"), status = document.getElementById("status");
+
+  function norm(s) { return (s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase(); }
+  function esc(s) { return (s || "").replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+  function rubKey(t) { return t.replace(/^[IVX]+\.\s*/, ""); }
+
+  function terms(q) {
+    var t = [], m, re = /"([^"]+)"|(\S+)/g;
+    while ((m = re.exec(q))) { var v = norm(m[1] || m[2]); if (v) t.push(v); }
+    return t;
+  }
+
+  function highlight(text, ts) {
+    text = (text || "").normalize("NFC");
+    var n = norm(text), ranges = [];
+    if (n.length !== text.length) return esc(text);
+    ts.forEach(function (t) {
+      if (t.length < 2) return;
+      var i = 0, idx;
+      while ((idx = n.indexOf(t, i)) !== -1) { ranges.push([idx, idx + t.length]); i = idx + t.length; }
+    });
+    if (!ranges.length) return esc(text);
+    ranges.sort(function (a, b) { return a[0] - b[0]; });
+    var merged = [ranges[0]];
+    for (var k = 1; k < ranges.length; k++) {
+      var last = merged[merged.length - 1];
+      if (ranges[k][0] <= last[1]) last[1] = Math.max(last[1], ranges[k][1]); else merged.push(ranges[k]);
+    }
+    var res = "", pos = 0;
+    merged.forEach(function (r) { res += esc(text.slice(pos, r[0])) + "<mark>" + esc(text.slice(r[0], r[1])) + "</mark>"; pos = r[1]; });
+    return res + esc(text.slice(pos));
+  }
+
+  function snippet(text, ts) {
+    var n = norm(text), pos = -1;
+    for (var i = 0; i < ts.length && pos < 0; i++) pos = n.indexOf(ts[i]);
+    if (text.length <= 320) return text;
+    var start = Math.max(0, (pos < 0 ? 0 : pos) - 120);
+    var s = text.slice(start, start + 320);
+    return (start > 0 ? "\u2026" : "") + s + (start + 320 < text.length ? "\u2026" : "");
+  }
+
+  function run() {
+    var q = qEl.value.trim(), r = rubEl.value;
+    var url = new URL(location.href);
+    if (q) url.searchParams.set("q", q); else url.searchParams.delete("q");
+    if (r) url.searchParams.set("r", r); else url.searchParams.delete("r");
+    history.replaceState(null, "", url);
+    if (!READY) return;
+    var ts = terms(q);
+    if (!ts.length && !r) { out.innerHTML = ""; status.textContent = ITEMS.length + " items in het archief. Typ een zoekterm."; return; }
+    var hits = ITEMS.filter(function (it) {
+      if (r && rubKey(it.rubric) !== r) return false;
+      return ts.every(function (t) { return it.hay.indexOf(t) !== -1; });
+    });
+    hits.sort(function (a, b) { return (a.note ? 1 : 0) - (b.note ? 1 : 0); });
+    status.textContent = hits.length +(hits.length === 1 ? " resultaat" : " resultaten") + (hits.length > 200 ? ", de eerste 200 worden getoond" : "");
+    out.innerHTML = hits.slice(0, 200).map(function (it) {
+      var src = it.links.slice(0, 3).map(function (l) { return '<a href="' + esc(l.href) + '" target="_blank" rel="noopener">' + esc(l.text) + "</a>"; }).join(" | ");
+      return '<div class="res"><a class="t" href="' + it.url + "#" + it.id + '">' + highlight(it.title, ts) + "</a>" +
+        '<div class="m">' + esc(it.week) + " | " + esc(rubKey(it.rubric)) + (it.meta ? " | " + esc(it.meta) : "") + "</div>" +
+        '<div class="s">' + highlight(snippet(it.text, ts), ts) + "</div>" +
+        (src ? '<div class="src">' + src + "</div>" : "") + "</div>";
+    }).join("");
+  }
+
+  var t0;
+  qEl.addEventListener("input", function () { clearTimeout(t0); t0 = setTimeout(run, 150); });
+  rubEl.addEventListener("change", run);
+
+  function whenPN(cb) { if (window.PN) cb(); else setTimeout(function () { whenPN(cb); }, 20); }
+
+  function load() {
+    var params = new URLSearchParams(location.search);
+    qEl.value = params.get("q") || "";
+    fetch("/", { cache: "no-cache" }).then(function (r) { return r.text(); }).then(function (html) {
+      var doc = new DOMParser().parseFromString(html, "text/html");
+      var seen = {}, eds = [];
+      doc.querySelectorAll('a[href]').forEach(function (a) {
+        var h = a.getAttribute("href");
+        var m = h.match(/^\/(\d{4})\/week-(\d{2})\/?$/);
+        if (m && !seen[h]) { seen[h] = 1; eds.push({ url: h.replace(/\/?$/, "/"), year: +m[1], week: +m[2] }); }
+      });
+      eds.sort(function (a, b) { return (b.year - a.year) || (b.week - a.week); });
+      status.textContent = "Bezig met laden van " + eds.length + " edities.";
+      return Promise.all(eds.map(function (e) {
+        return fetch(e.url).then(function (r) { return r.ok ? r.text() : ""; }).then(function (h) { e.html = h; }).catch(function () { e.html = ""; });
+      })).then(function () { return eds; });
+    }).then(function (eds) {
+      var rubs = {};
+      eds.forEach(function (e) {
+        if (!e.html) return;
+        var doc = new DOMParser().parseFromString(e.html, "text/html");
+        window.PN.parseEdition(doc).forEach(function (r) {
+          r.items.forEach(function (it) {
+            rubs[rubKey(r.title)] = 1;
+            ITEMS.push({ url: e.url, week: "Week " + e.week + " " + e.year, rubric: r.title, id: it.id, title: it.title, meta: it.meta, text: it.text, links: it.links,
+              hay: norm(it.title + " " + it.meta + " " + it.text + " " + it.links.map(function (l) { return l.text + " " + l.href; }).join(" ")) });
+          });
+          /* Toelichtende alinea's per rubriek (controles, verwijzingen naar uitspraken buiten de periode) */
+          if (/^Geraadpleegde bronnen/i.test(r.title)) return;
+          var notes = r.notes.filter(function (n) { return !/geraadpleegd worden\.?$/.test(n.textContent.trim()); });
+          if (!notes.length) return;
+          var txt = notes.map(function (n) { return n.textContent.replace(/\s*\|\s*/g, " ").replace(/\s+/g, " ").trim(); }).join(" ");
+          var lk = [];
+          notes.forEach(function (n) { n.querySelectorAll("a").forEach(function (a) { lk.push({ text: a.textContent.trim(), href: a.getAttribute("href") }); }); });
+          rubs[rubKey(r.title)] = 1;
+          ITEMS.push({ url: e.url, week: "Week " + e.week + " " + e.year, rubric: r.title, id: "r-" + window.PN.slug(rubKey(r.title)),
+            title: "Toelichting bij " + rubKey(r.title), meta: "", text: txt, links: lk, note: true,
+            hay: norm(txt + " " + lk.map(function (l) { return l.text + " " + l.href; }).join(" ")) });
+        });
+      });
+      Object.keys(rubs).forEach(function (k) {
+        var o = document.createElement("option"); o.value = k; o.textContent = k; rubEl.appendChild(o);
+      });
+      rubEl.value = params.get("r") || "";
+      READY = true;
+      run();
+      if (!qEl.value) qEl.focus();
+    }).catch(function () {
+      status.textContent = "De edities konden niet worden geladen. Probeer het later opnieuw.";
+    });
+  }
+  whenPN(load);
+})();
+</script>
+</body></html>

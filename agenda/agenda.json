@@ -1,0 +1,276 @@
+{
+ "bijgewerkt": "2026-12-18",
+ "items": [
+  {
+   "date": "2026-12-29",
+   "title": "DNB publiceert beleidsdekkingsgraden november",
+   "category": "Toezicht",
+   "type": "publicatie",
+   "note": "Gepland moment volgens de publicatiekalender van DNB.",
+   "edition": "/2026/week-50/",
+   "item": "dnb-kwartaalstatistieken-pensioenfondsen-q3-2026",
+   "item_title": "DNB: kwartaalstatistieken pensioenfondsen Q3 2026",
+   "source": {
+    "text": "DNB publicatiekalender",
+    "href": "https://www.dnb.nl/statistieken/publicatiekalender/"
+   }
+  },
+  {
+   "date": "2026-12-31",
+   "title": "MijnABP gesloten in aanloop naar invaren",
+   "category": "Wtp-transitie",
+   "type": "uitvoering",
+   "note": "Volgens de ABP-pensioengids is MijnABP tussen 31 december 2026 en maart 2027 beperkt beschikbaar.",
+   "edition": "/2026/week-50/",
+   "item": "abp-sluit-mijnabp-gefaseerd-in-aanloop-naar-invaren-per-1-januari-2027",
+   "item_title": "ABP sluit MijnABP gefaseerd in aanloop naar invaren per 1 januari 2027",
+   "source": {
+    "text": "ABP PensioenGids",
+    "href": "https://pensioengids.abp.nl/downloads/juli-2026/ABP_PensioenGids-Burger-ik-krijg-pensioen.pdf"
+   }
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Peildatum dekkingsgraad voor invaren per 1 januari 2027",
+   "category": "Wtp-transitie",
+   "type": "peildatum",
+   "note": "De dekkingsgraad op deze datum bepaalt bij onder meer ABP en PME de verdeling van het vermogen en eventuele compensatie bij de overstap.",
+   "edition": "/2026/week-30/",
+   "item": "abp-dekkingsgraad-126-9-eind-juni-overstap-per-1-januari-2027",
+   "item_title": "ABP: dekkingsgraad 126,9% eind juni, overstap per 1 januari 2027",
+   "source": {
+    "text": "Kwartaalbericht ABP Q2 2026",
+    "href": "https://www.abp.nl/content/dam/abp/documenten/persberichten/kwartaalbericht-q2-2026.pdf"
+   }
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Circa 37 fondsen varen in, waaronder ABP en PME",
+   "category": "Wtp-transitie",
+   "type": "ingang",
+   "note": "Volgens de verzamelbrief van november gaan circa 37 fondsen met ongeveer 8 miljoen deelnemers over. Pensioenfonds PGB heeft de overstap uitgesteld.",
+   "edition": "/2026/week-48/",
+   "item": "verzamelbrief-pensioenonderwerpen-37-fondsen-varen-op-1-januari-2027-in-29-fonds",
+   "item_title": "Verzamelbrief pensioenonderwerpen: 37 fondsen varen op 1 januari 2027 in, 29 fondsen varen niet in",
+   "source": {
+    "text": "Kamerbrief (Tweede Kamer)",
+    "href": "https://www.tweedekamer.nl/kamerstukken/brieven_regering/detail?id=2026Z26641&did=2026D61640"
+   }
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Fiscale verzamelwet 2027 treedt in werking",
+   "category": "Wetgeving",
+   "type": "ingang",
+   "note": "Met onder meer de regeling voor pensioen na de uiterste ingangsdatum bij onvindbare gerechtigden.",
+   "edition": "/2026/week-46/",
+   "item": "fiscale-verzamelwet-2027-in-het-staatsblad-pensioen-na-de-uiterste-ingangsdatum",
+   "item_title": "Fiscale verzamelwet 2027 in het Staatsblad: pensioen na de uiterste ingangsdatum",
+   "source": {
+    "text": "Staatsblad 2026, 376",
+    "href": "https://zoek.officielebekendmakingen.nl/stb-2026-376.html"
+   }
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Gewijzigde verplichtstelling Bpf Architectenbureaus",
+   "category": "Bedrijfstakpensioenfondsen",
+   "type": "ingang",
+   "note": "Wijziging van de verplichtstelling zonder terugwerkende kracht.",
+   "edition": "/2026/week-37/",
+   "item": "besluit-tot-wijziging-verplichtstelling-bpf-architectenbureaus",
+   "item_title": "Besluit tot wijziging verplichtstelling Bpf Architectenbureaus",
+   "source": {
+    "text": "Stcrt. 2026, 29151",
+    "href": "https://zoek.officielebekendmakingen.nl/stcrt-2026-29151.pdf"
+   }
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Gewijzigde verplichtstelling Oak Pensioen",
+   "category": "Bedrijfstakpensioenfondsen",
+   "type": "ingang",
+   "note": "Besluit van 15 december 2026 tot wijziging en gedeeltelijke intrekking van de verplichtstelling.",
+   "source": {
+    "text": "Stcrt. 2026, 39144",
+    "href": "https://zoek.officielebekendmakingen.nl/stcrt-2026-39144.html"
+   }
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Nieuwe rekenregels en voorlopige fiscale bedragen 2027",
+   "category": "Wetgeving",
+   "type": "ingang",
+   "note": "Onder meer de voorlopige bedragen voor het maximaal pensioengevend salaris (€ 137.800) en de minimale AOW-franchise (€ 19.892).",
+   "edition": "/2026/week-50/",
+   "item": "rekenregels-per-1-januari-2027-en-voorlopige-fiscale-kerncijfers-pensioen",
+   "item_title": "Rekenregels per 1 januari 2027 en voorlopige fiscale kerncijfers pensioen",
+   "source": {
+    "text": "CAP V&A 26-008",
+    "href": "https://centraalaanspreekpuntpensioenen.belastingdienst.nl/publicaties/va-26-008-v261211/"
+   }
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Normpremie payrollkrachten naar 15,8% van de pensioengrondslag",
+   "category": "Wetgeving",
+   "type": "ingang",
+   "note": "Het percentage voor een adequate pensioenregeling voor payrollkrachten stijgt van 15,2% naar 15,8%.",
+   "edition": "/2026/week-44/",
+   "item": "normpremie-adequate-pensioenregeling-payrollkrachten-2027-stijgt-naar-15-8",
+   "item_title": "Normpremie adequate pensioenregeling payrollkrachten 2027 stijgt naar 15,8%",
+   "source": {
+    "text": "Staatscourant 2026, 37119",
+    "href": "https://zoek.officielebekendmakingen.nl/stcrt-2026-37119.html"
+   }
+  },
+  {
+   "date": "2027-01-01",
+   "title": "PWRI verhoogt uitkeringen met 9,55%",
+   "category": "Wtp-transitie",
+   "type": "ingang",
+   "note": "Voor het eerst uitbetaald op 22 januari 2027.",
+   "edition": "/2026/week-47/",
+   "item": "pwri-verhoogt-uitkeringen-per-1-januari-2027-met-9-55",
+   "item_title": "PWRI verhoogt uitkeringen per 1 januari 2027 met 9,55%",
+   "source": {
+    "text": "PWRI-bericht",
+    "href": "https://www.pwri.nl/over-pwri/nieuws/2026/pwri-verhoogt-de-pensioenen"
+   }
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Pensioenfonds ING verhoogt pensioenen met 3%",
+   "category": "Wtp-transitie",
+   "type": "ingang",
+   "note": "Laatste verhoging in de huidige vorm, het fonds stapt per 1 juli 2027 over.",
+   "edition": "/2026/week-50/",
+   "item": "pensioenfonds-ing-verhoogt-pensioenen-per-1-januari-2027-met-3",
+   "item_title": "Pensioenfonds ING verhoogt pensioenen per 1 januari 2027 met 3%",
+   "source": {
+    "text": "Bericht Pensioenfonds ING",
+    "href": "https://pensioenfondsing.nl/nieuws/2026/december/alle-pensioenen-per-1-januari-2027-verhoogd"
+   }
+  },
+  {
+   "date": "2027-01-08",
+   "title": "Laatste dag zienswijze Bpf Detailhandel",
+   "category": "Bedrijfstakpensioenfondsen",
+   "type": "deadline",
+   "note": "Zienswijzen op de aanvraag tot wijziging en gedeeltelijke intrekking van de verplichtstelling, via cao.minszw.nl.",
+   "edition": "/2026/week-50/",
+   "item": "aanvraag-wijziging-en-gedeeltelijke-intrekking-verplichtstelling-bpf-detailhande",
+   "item_title": "Aanvraag wijziging en gedeeltelijke intrekking verplichtstelling Bpf Detailhandel",
+   "source": {
+    "text": "Stcrt. 2026, 44155",
+    "href": "https://zoek.officielebekendmakingen.nl/stcrt-2026-44155.html"
+   }
+  },
+  {
+   "date": "2027-02-26",
+   "title": "Transitierapportage verzekeraars en ppi's bij DNB",
+   "category": "Toezicht",
+   "type": "deadline",
+   "note": "Uiterste datum voor de rapportage over de omzetting van verzekerde regelingen en ppi-regelingen naar de Wtp, via DLR. DNB herhaalt de uitvraag elk kwartaal.",
+   "source": {
+    "text": "DNB-bericht 16 december 2026",
+    "href": "https://www.dnb.nl/nieuws-voor-de-sector/toezicht-2026/q4/transitienieuws-transitierapportage-voor-verzekeraars-en-ppi-s-2027-uiterlijk-26-februari/"
+   }
+  },
+  {
+   "date": "2027-07-01",
+   "title": "Beoogde inwerkingtreding Wet toezeggingen Wtp",
+   "category": "Wetgeving",
+   "type": "ingang",
+   "note": "Verschoven van 1 januari 2027 naar 1 juli 2027.",
+   "edition": "/2026/week-48/",
+   "item": "wetsvoorstel-toezeggingen-wtp-nota-naar-aanleiding-van-het-verslag-en-nota-van-w",
+   "item_title": "Wetsvoorstel toezeggingen Wtp: nota naar aanleiding van het verslag en nota van wijziging, inwerkingtreding naar 1 juli 2027",
+   "source": {
+    "text": "Nota naar aanleiding van het verslag",
+    "href": "https://www.tweedekamer.nl/kamerstukken/detail?id=2026Z26405&did=2026D61160"
+   }
+  },
+  {
+   "date": "2027-07-01",
+   "title": "DNB-besluit op invaarmeldingen voor overstap per 1 januari 2028",
+   "category": "Toezicht",
+   "type": "deadline",
+   "note": "DNB wil uiterlijk op deze datum besluiten over implementatie- en invaarmeldingen van fondsen die per 1 januari 2028 overstappen.",
+   "edition": "/2026/week-36/",
+   "item": "dnb-zo-verloopt-de-beoordeling-in-de-eindfase-van-de-transitie",
+   "item_title": "DNB: zo verloopt de beoordeling in de eindfase van de transitie",
+   "source": {
+    "text": "DNB-transitienieuws eindfase",
+    "href": "https://www.dnb.nl/nieuws-voor-de-sector/toezicht-2026/q3/transitienieuws-eindfase-pensioentransitie/"
+   }
+  },
+  {
+   "date": "2027-07-01",
+   "title": "Kabinetsbrief over afstorten pensioen in eigen beheer",
+   "category": "Wetgeving",
+   "type": "publicatie",
+   "note": "Het kabinet informeert de Kamer vóór deze datum over een mogelijke fiscaal neutrale omzetting van pensioen in eigen beheer.",
+   "edition": "/2026/week-46/",
+   "item": "pensioen-in-eigen-beheer-kabinet-wil-afstorten-in-lijfrente-verkennen-motie-van-",
+   "item_title": "Pensioen in eigen beheer: kabinet wil afstorten in lijfrente verkennen, motie Van Eijk vraagt om regeling",
+   "source": {
+    "text": "Brief staatssecretaris (37 022, nr. 37)",
+    "href": "https://zoek.officielebekendmakingen.nl/kst-1278904.html"
+   }
+  },
+  {
+   "date": "2027-07-01",
+   "title": "Pensioenfonds ING stapt over naar het nieuwe stelsel",
+   "category": "Wtp-transitie",
+   "type": "ingang",
+   "note": "De jaarlijkse aanpassing verschuift daarna naar 1 april.",
+   "edition": "/2026/week-50/",
+   "item": "pensioenfonds-ing-verhoogt-pensioenen-per-1-januari-2027-met-3",
+   "item_title": "Pensioenfonds ING verhoogt pensioenen per 1 januari 2027 met 3%",
+   "source": {
+    "text": "Bericht Pensioenfonds ING",
+    "href": "https://pensioenfondsing.nl/nieuws/2026/december/alle-pensioenen-per-1-januari-2027-verhoogd"
+   }
+  },
+  {
+   "date": "2028-01-01",
+   "title": "Einde wettelijke transitieperiode Wtp",
+   "category": "Wtp-transitie",
+   "type": "deadline",
+   "note": "Uiterste datum waarop pensioenregelingen aan de Wtp moeten voldoen, ook verzekerde regelingen en ppi-regelingen.",
+   "edition": "/2026/week-42/",
+   "item": "dnb-nog-circa-55-fondsen-varen-na-1-januari-2027-in-38-000-verzekerde-regelingen",
+   "item_title": "DNB: nog circa 55 fondsen varen na 1 januari 2027 in, 38.000 verzekerde regelingen nog om te zetten",
+   "source": {
+    "text": "DNB: kwartaalupdate voortgang transitie",
+    "href": "https://www.dnb.nl/nieuws-voor-de-sector/toezicht-2026/q4/transitienieuws-kwartaalupdate-voortgang-transitie/"
+   }
+  },
+  {
+   "date": "2028-04-01",
+   "title": "Informatie bedrag ineens op Mijnpensioenoverzicht.nl",
+   "category": "Toezicht",
+   "type": "deadline",
+   "note": "Uitvoerders moeten uiterlijk op deze datum per deelnemer informatie over het bedrag ineens aanleveren bij Stichting Pensioenregister.",
+   "source": {
+    "text": "AFM Transitiebulletin december 2026",
+    "href": "https://www.afm.nl/nl-nl/sector/actueel/2026/dec/tb-bedrag-ineens"
+   }
+  },
+  {
+   "date": "2029-01-01",
+   "title": "Wet herziening bedrag ineens treedt in werking",
+   "category": "Wetgeving",
+   "type": "ingang",
+   "note": "Deelnemers kunnen bij pensioeningang maximaal 10% ineens laten uitbetalen.",
+   "edition": "/2026/week-50/",
+   "item": "besluit-bedrag-ineens-gepubliceerd-in-het-staatsblad",
+   "item_title": "Besluit bedrag ineens gepubliceerd in het Staatsblad",
+   "source": {
+    "text": "Stb. 2026, 435",
+    "href": "https://zoek.officielebekendmakingen.nl/stb-2026-435.pdf"
+   }
+  }
+ ]
+}

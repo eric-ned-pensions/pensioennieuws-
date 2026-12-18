@@ -130,6 +130,51 @@
     return "mailto:?subject=" + encodeURIComponent("Pensioennieuws: " + title) + "&body=" + encodeURIComponent(title + "\n\n" + url);
   }
 
+  /* Mail: keuzemenu, omdat mailto zonder ingesteld mailprogramma (webmail) niets doet */
+  var mailPop = null;
+  function closeMail() { if (mailPop) { mailPop.remove(); mailPop = null; } }
+  function mailMenu(anchor, href) {
+    closeMail();
+    var q = href.slice(href.indexOf("?") + 1), subject = "", body = "";
+    q.split("&").forEach(function (kv) {
+      var i = kv.indexOf("="), k = kv.slice(0, i), v = decodeURIComponent(kv.slice(i + 1));
+      if (k === "subject") subject = v; else if (k === "body") body = v;
+    });
+    var es = encodeURIComponent(subject), eb = encodeURIComponent(body);
+    var opts = [
+      ["Mailprogramma op dit apparaat", href, false],
+      ["Gmail", "https://mail.google.com/mail/?view=cm&fs=1&su=" + es + "&body=" + eb, true],
+      ["Outlook.com", "https://outlook.live.com/mail/0/deeplink/compose?subject=" + es + "&body=" + eb, true]
+    ];
+    var d = document.createElement("div");
+    d.className = "pn-mailpop";
+    d.setAttribute("role", "menu");
+    d.innerHTML = opts.map(function (o) {
+      return '<a role="menuitem" href="' + esc(o[1]) + '"' + (o[2] ? ' target="_blank" rel="noopener"' : "") + ">" + esc(o[0]) + "</a>";
+    }).join("") + '<button type="button" role="menuitem">Kopieer tekst voor een mail</button>';
+    d.querySelector("button").addEventListener("click", function () {
+      copy(subject + "\n\n" + body).then(function () { toast("Tekst gekopieerd, plak hem in je mail"); },
+        function () { window.prompt("Kopieer de tekst", subject + " " + body.replace(/\n+/g, " ")); });
+      closeMail();
+    });
+    d.addEventListener("click", function (e) { if (e.target.tagName === "A") setTimeout(closeMail, 0); });
+    document.body.appendChild(d);
+    var r = anchor.getBoundingClientRect(), w = d.offsetWidth, h = d.offsetHeight;
+    var left = Math.max(8, Math.min(r.left + window.scrollX, window.scrollX + document.documentElement.clientWidth - w - 8));
+    var top = r.bottom + window.scrollY + 4;
+    if (r.bottom + h + 80 > window.innerHeight && r.top - h - 4 > 0) top = r.top + window.scrollY - h - 4;
+    d.style.left = left + "px"; d.style.top = top + "px";
+    mailPop = d;
+    var first = d.querySelector("a"); if (first) first.focus();
+  }
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest ? e.target.closest('a[href^="mailto:?"]') : null;
+    if (a && !(mailPop && mailPop.contains(a))) { e.preventDefault(); mailMenu(a, a.getAttribute("href")); return; }
+    if (mailPop && !mailPop.contains(e.target)) closeMail();
+  });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") closeMail(); });
+  window.addEventListener("resize", closeMail);
+
   function actionsHtml(title, url, id) {
     var saved = isSaved(url.split("#")[0].replace(location.origin, ""), id);
     return '<span class="pn-acts">' +
@@ -190,6 +235,10 @@
       ".pn-tabs a.pn-cur svg{stroke:" + C.gold + ";}",
       ".pn-toast{position:fixed;left:50%;bottom:78px;transform:translateX(-50%);background:" + C.navy + ";color:#fff;padding:8px 14px;border-radius:6px;font-size:13px;z-index:60;font-family:Arial,Helvetica,sans-serif;transition:opacity .5s;}",
       ".pn-toast-out{opacity:0;}",
+      ".pn-mailpop{position:absolute;z-index:70;min-width:220px;background:#fff;border:1px solid " + C.navy + ";border-radius:8px;box-shadow:0 4px 14px rgba(12,35,64,.15);padding:4px 0;font-family:Arial,Helvetica,sans-serif;}",
+      ".pn-mailpop a,.pn-mailpop button{display:block;width:100%;box-sizing:border-box;text-align:left;padding:9px 14px;font-size:13px;color:" + C.navy + ";text-decoration:none;background:none;border:0;cursor:pointer;font-family:inherit;}",
+      ".pn-mailpop a:hover,.pn-mailpop button:hover,.pn-mailpop a:focus,.pn-mailpop button:focus{background:#F4EFE3;outline:none;}",
+      ".pn-mailpop button{border-top:1px solid " + C.line + ";}",
       "@media print{body{padding-bottom:0;}.pn-bar,.pn-nav,.pn-toggle,.pn-notes-t,.pn-acts,.pn-tabs,.pn-chips{display:none !important;}.pn-more{display:inline !important;}.pn-hidden,.pn-rc{display:block !important;}}"
     ].join("\n");
     document.head.appendChild(s);

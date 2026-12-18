@@ -28,3 +28,7 @@ Andere alinea's in een rubriek gelden als toelichting. Het item-id voor directe 
 - Delen gebruikt het deelmenu van het toestel als dat er is, anders wordt de link gekopieerd. "Mail" opent een e-mail met titel en link.
 - Bewaren slaat items op in de browser (localStorage) en is alleen op dat apparaat zichtbaar, op `/bewaard/`.
 - Onderaan elke pagina staat een navigatiebalk: Deze week (meest recente editie), Zoeken, Agenda, Bewaard, Archief.
+
+## Kerncijfers
+
+`/kerncijfers/` bevat het overzicht "Kerncijfers 2027" (fiscale en sociale kerncijfers, uitkeringsbedragen en normbedragen per 1 januari 2027), met de pdf `/kerncijfers/Kerncijfers-2027.pdf` om te downloaden. De cijfers voor 2027 zijn op 18 december 2026 gecontroleerd aan de hand van CAP V&A 26-008, de Rekenregels per 1 januari 2027 (met bijlagen), "Uitkeringsbedragen per 1 januari 2027" van SZW, CBS en AWVN (RVU). Bedragen die het CAP voorlopig noemt, hebben het label "voorlopig".

@@ -236,7 +236,7 @@
     var wrap = document.createElement("div");
     var nav = document.createElement("p");
     nav.className = "pn-nav";
-    nav.innerHTML = '<a href="/">Archief</a><a href="/zoeken/">Zoeken</a><a href="/agenda/">Agenda</a><a href="/bewaard/">Bewaard</a>';
+    nav.innerHTML = '<a href="/">Archief</a><a href="/zoeken/">Zoeken</a><a href="/agenda/">Agenda</a><a href="/kerncijfers/">Kerncijfers</a><a href="/bewaard/">Bewaard</a>';
     var bar = document.createElement("div");
     bar.className = "pn-bar";
     bar.innerHTML = '<form action="/zoeken/" method="get" role="search"><input type="search" name="q" placeholder="Zoek in alle edities" aria-label="Zoeken"><button type="submit">Zoek</button></form>' +

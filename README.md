@@ -21,3 +21,10 @@ Andere alinea's in een rubriek gelden als toelichting. Het item-id voor directe 
 ## Agenda
 
 `agenda/agenda.json` bevat `bijgewerkt` (JJJJ-MM-DD) en `items`, elk met `date`, `title`, `category` (Wetgeving, Toezicht, Wtp-transitie, Bedrijfstakpensioenfondsen of Rechtspraak), `type` (deadline, ingang, peildatum, publicatie of uitvoering), `note`, en waar mogelijk `edition` (bijvoorbeeld `/2026/week-50/`), `item` (het item-id) en `source` (`text`, `href`). Verstreken data blijven staan; de pagina toont ze onder "Verstreken data".
+
+## Labels, delen en bewaren
+
+- Labels per item worden automatisch toegekend op trefwoorden (zie `LABELS` in site.js). Een item kan ze ook expliciet krijgen met `data-labels="Fiscaal, Werkgevers"` op de `<p>`; dan gelden alleen die. Vaste labels: Fiscaal, DGA's, Werkgevers, Verzekerde regelingen, Bpf, Wtp-transitie, Nabestaanden, Arbeidsongeschiktheid, Zelfstandigen, AOW. Klikken op een label toont alle items met dat label (`/zoeken/?l=`).
+- Delen gebruikt het deelmenu van het toestel als dat er is, anders wordt de link gekopieerd. "Mail" opent een e-mail met titel en link.
+- Bewaren slaat items op in de browser (localStorage) en is alleen op dat apparaat zichtbaar, op `/bewaard/`.
+- Onderaan elke pagina staat een navigatiebalk: Deze week (meest recente editie), Zoeken, Agenda, Bewaard, Archief.

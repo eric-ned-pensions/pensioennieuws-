@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bewaard in Pensioennieuws</title>
+<script src="/assets/site.js" defer></script>
+<style>
+body{margin:0;background:#ECE7DB;font-family:Arial,Helvetica,sans-serif;color:#3A4A63;}
+.wrap{max-width:720px;margin:0 auto;background:#FBFAF6;min-height:100vh;}
+.head{background:#0C2340;border-top:6px solid #E3A82B;border-bottom:6px solid #E3A82B;padding:22px 26px;}
+.kick{color:#E3A82B;font-size:12px;font-weight:bold;letter-spacing:1px;}
+.h1{color:#fff;font-size:24px;font-weight:bold;margin-top:6px;}
+.sub{color:#9FB6D2;font-size:14px;margin-top:4px;}
+.main{padding:8px 26px 30px 26px;font-size:14px;line-height:1.55;}
+.nav{font-size:13px;margin:10px 0 0 0;}
+.nav a{color:#2F6DA6;margin-right:14px;}
+.res{border-left:3px solid #E4DED0;padding:2px 0 2px 10px;margin:14px 0;}
+.res a.t{color:#0C2340;font-weight:bold;text-decoration:none;}
+.res a.t:hover{text-decoration:underline;}
+.res .m{color:#B67E12;font-size:12px;}
+.small{font-size:12px;color:#6B7A90;}
+.foot{background:#0C2340;height:6px;border-top:4px solid #E3A82B;}
+</style></head>
+<body>
+<div class="wrap">
+<div class="head">
+<div class="kick">BEWAARD</div>
+<div class="h1">Pensioennieuws</div>
+<div class="sub">Items die je op dit apparaat hebt bewaard</div>
+</div>
+<div class="main">
+<p class="nav"><a href="/">Archief</a><a href="/zoeken/">Zoeken</a><a href="/agenda/">Agenda</a></p>
+<div id="out"><p class="small">Bewaarde items worden geladen.</p></div>
+<p class="small">Bewaarde items staan alleen in deze browser op dit apparaat. Ze worden niet gesynchroniseerd met andere apparaten en verdwijnen als de browsergegevens worden gewist. Gebruik "Bewaren" bij een item in een editie of in de zoekresultaten om het hier te zetten.</p>
+</div>
+<div class="foot"></div>
+</div>
+<script>
+(function () {
+  "use strict";
+  function whenPN(cb) { if (window.PN) cb(); else setTimeout(function () { whenPN(cb); }, 20); }
+  whenPN(function () {
+    var PN = window.PN, out = document.getElementById("out"), list = [];
+    function render() {
+      list = PN.savedList();
+      if (!list.length) { out.innerHTML = '<p>Er zijn nog geen items bewaard.</p>'; return; }
+      out.innerHTML = '<p class="small">' + list.length + (list.length === 1 ? " bewaard item" : " bewaarde items") + ", meest recent bewaard bovenaan.</p>" +
+        list.map(function (it, k) {
+          var abs = location.origin + it.url + "#" + it.id;
+          return '<div class="res" data-k="' + k + '"><a class="t" href="' + PN.esc(it.url + "#" + it.id) + '">' + PN.esc(it.title) + "</a>" +
+            '<div class="m">' + PN.esc([it.week, it.meta].filter(Boolean).join(" | ")) + "</div>" +
+            PN.chipsHtml(it.labels || []) + PN.actionsHtml(it.title, abs, it.id) + "</div>";
+        }).join("");
+    }
+    PN.bindActions(out, function (b) {
+      var el = b.closest(".res"); if (!el) return null;
+      var it = list[+el.getAttribute("data-k")]; if (!it) return null;
+      return { url: it.url, id: it.id, abs: location.origin + it.url + "#" + it.id, title: it.title, meta: it.meta, week: it.week, labels: it.labels,
+        onChange: function () { setTimeout(render, 300); } };
+    });
+    render();
+  });
+})();
+</script>
+</body></html>

@@ -39,6 +39,7 @@ mark{background:#F6E7C4;color:inherit;padding:0 1px;}
 <div class="controls">
 <input id="q" type="search" placeholder="Bijvoorbeeld: MITT, vrijwillige voortzetting, ECLI:NL:HR:2026:1905" aria-label="Zoekterm" autocomplete="off">
 <select id="rub" aria-label="Rubriek"><option value="">Alle rubrieken</option></select>
+<select id="lab" aria-label="Label"><option value="">Alle labels</option></select>
 </div>
 <div class="status" id="status">Edities worden geladen.</div>
 <div id="out"></div>
@@ -50,7 +51,7 @@ mark{background:#F6E7C4;color:inherit;padding:0 1px;}
 (function () {
   "use strict";
   var ITEMS = [], READY = false;
-  var qEl = document.getElementById("q"), rubEl = document.getElementById("rub");
+  var qEl = document.getElementById("q"), rubEl = document.getElementById("rub"), labEl = document.getElementById("lab");
   var out = document.getElementById("out"), status = document.getElementById("status");
 
   function norm(s) { return (s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase(); }
@@ -94,32 +95,37 @@ mark{background:#F6E7C4;color:inherit;padding:0 1px;}
   }
 
   function run() {
-    var q = qEl.value.trim(), r = rubEl.value;
+    var q = qEl.value.trim(), r = rubEl.value, l = labEl.value;
     var url = new URL(location.href);
     if (q) url.searchParams.set("q", q); else url.searchParams.delete("q");
     if (r) url.searchParams.set("r", r); else url.searchParams.delete("r");
+    if (l) url.searchParams.set("l", l); else url.searchParams.delete("l");
     history.replaceState(null, "", url);
     if (!READY) return;
     var ts = terms(q);
-    if (!ts.length && !r) { out.innerHTML = ""; status.textContent = ITEMS.length + " items in het archief. Typ een zoekterm."; return; }
+    if (!ts.length && !r && !l) { out.innerHTML = ""; status.textContent = ITEMS.length + " items in het archief. Typ een zoekterm."; return; }
     var hits = ITEMS.filter(function (it) {
       if (r && rubKey(it.rubric) !== r) return false;
+      if (l && (it.labels || []).indexOf(l) === -1) return false;
       return ts.every(function (t) { return it.hay.indexOf(t) !== -1; });
     });
     hits.sort(function (a, b) { return (a.note ? 1 : 0) - (b.note ? 1 : 0); });
     status.textContent = hits.length +(hits.length === 1 ? " resultaat" : " resultaten") + (hits.length > 200 ? ", de eerste 200 worden getoond" : "");
     out.innerHTML = hits.slice(0, 200).map(function (it) {
       var src = it.links.slice(0, 3).map(function (l) { return '<a href="' + esc(l.href) + '" target="_blank" rel="noopener">' + esc(l.text) + "</a>"; }).join(" | ");
-      return '<div class="res"><a class="t" href="' + it.url + "#" + it.id + '">' + highlight(it.title, ts) + "</a>" +
+      var abs = location.origin + it.url + "#" + it.id;
+      return '<div class="res" data-k="' + ITEMS.indexOf(it) + '"><a class="t" href="' + it.url + "#" + it.id + '">' + highlight(it.title, ts) + "</a>" +
         '<div class="m">' + esc(it.week) + " | " + esc(rubKey(it.rubric)) + (it.meta ? " | " + esc(it.meta) : "") + "</div>" +
         '<div class="s">' + highlight(snippet(it.text, ts), ts) + "</div>" +
-        (src ? '<div class="src">' + src + "</div>" : "") + "</div>";
+        (it.labels && it.labels.length ? window.PN.chipsHtml(it.labels) : "") +
+        (src ? '<div class="src">' + src + "</div>" : "") + (it.note ? "" : window.PN.actionsHtml(it.title, abs, it.id)) + "</div>";
     }).join("");
   }
 
   var t0;
   qEl.addEventListener("input", function () { clearTimeout(t0); t0 = setTimeout(run, 150); });
   rubEl.addEventListener("change", run);
+  labEl.addEventListener("change", run);
 
   function whenPN(cb) { if (window.PN) cb(); else setTimeout(function () { whenPN(cb); }, 20); }
 
@@ -147,7 +153,7 @@ mark{background:#F6E7C4;color:inherit;padding:0 1px;}
         window.PN.parseEdition(doc).forEach(function (r) {
           r.items.forEach(function (it) {
             rubs[rubKey(r.title)] = 1;
-            ITEMS.push({ url: e.url, week: "Week " + e.week + " " + e.year, rubric: r.title, id: it.id, title: it.title, meta: it.meta, text: it.text, links: it.links,
+            ITEMS.push({ url: e.url, week: "Week " + e.week + " " + e.year, rubric: r.title, id: it.id, title: it.title, meta: it.meta, text: it.text, links: it.links, labels: it.labels,
               hay: norm(it.title + " " + it.meta + " " + it.text + " " + it.links.map(function (l) { return l.text + " " + l.href; }).join(" ")) });
           });
           /* Toelichtende alinea's per rubriek (controles, verwijzingen naar uitspraken buiten de periode) */
@@ -167,6 +173,13 @@ mark{background:#F6E7C4;color:inherit;padding:0 1px;}
         var o = document.createElement("option"); o.value = k; o.textContent = k; rubEl.appendChild(o);
       });
       rubEl.value = params.get("r") || "";
+      window.PN.LABELS.forEach(function (k) { var o = document.createElement("option"); o.value = k; o.textContent = k; labEl.appendChild(o); });
+      labEl.value = params.get("l") || "";
+      window.PN.bindActions(out, function (b) {
+        var el = b.closest(".res"); if (!el) return null;
+        var it = ITEMS[+el.getAttribute("data-k")]; if (!it) return null;
+        return { url: it.url, id: it.id, abs: location.origin + it.url + "#" + it.id, title: it.title, meta: it.meta, week: it.week, labels: it.labels };
+      });
       READY = true;
       run();
       if (!qEl.value) qEl.focus();

@@ -1,0 +1,1150 @@
+{
+ "jaar": 2027,
+ "stand": "2026-12-18",
+ "titel": "Kerncijfers 2027",
+ "ondertitel": "Fiscale en sociale kerncijfers, uitkeringsbedragen en normbedragen per 1 januari 2027",
+ "pdf": "Kerncijfers-2027.pdf",
+ "toelichting": "Een bedrag met \"(v)\" is voorlopig: het CAP noemt het voorlopig, onder voorbehoud van de definitieve vaststelling van de AOW-uitkeringen. De cijfers voor 2027 zijn gecontroleerd aan de hand van de bronnen onderaan. De kolommen 2025 en 2026 zijn ter vergelijking opgenomen. Bedragen in euro's, jaarbedragen afgerond op hele euro's.",
+ "secties": [
+  {
+   "id": "pensioen",
+   "titel": "Pensioen (fiscaal)",
+   "pdf_kop": "Kerncijfers 2027",
+   "pdf_onderkop": "Fiscale en sociale kerncijfers voor pensioen en arbeidsvoorwaarden",
+   "intro": "Bedragen uit CAP V&A 26-008 van 11 december 2026.",
+   "tabellen": [
+    {
+     "id": "aow-franchise",
+     "titel": "AOW-franchise",
+     "kop": [
+      "",
+      "2025",
+      "2026",
+      "2027"
+     ],
+     "rijen": [
+      [
+       "Franchise (100/70 AOW)",
+       "19.795",
+       "20.541",
+       "21.313 (v)"
+      ],
+      [
+       "Minimale franchise middelloon- en beschikbare premieregelingen (100/75 AOW)",
+       "18.475",
+       "19.172",
+       "19.892 (v)"
+      ],
+      [
+       "Minimale franchise eindloonregelingen (100/66,28 AOW)",
+       "20.905",
+       "21.694",
+       "22.509 (v)"
+      ]
+     ],
+     "noot": [
+      "(v) Voorlopig volgens CAP V&A 26-008 van 11 december 2026, onder voorbehoud van de definitieve vaststelling van de AOW-uitkeringen."
+     ]
+    },
+    {
+     "id": "maximum-pensioengevend-loon",
+     "titel": "Maximum pensioengevend loon",
+     "kop": [
+      "",
+      "2025",
+      "2026",
+      "2027"
+     ],
+     "rijen": [
+      [
+       "Maximum pensioengevend loon (art. 18ga Wet LB 1964)",
+       "137.800",
+       "137.800",
+       "137.800 (v)"
+      ]
+     ],
+     "noot": [
+      "De aftoppingsgrens blijft volgens het Belastingplan 2027 bevroren tot en met 2032."
+     ]
+    },
+    {
+     "id": "opbouwpercentages",
+     "titel": "Maximale opbouwpercentages ouderdomspensioen per dienstjaar",
+     "kop": [
+      "",
+      "2025",
+      "2026",
+      "2027"
+     ],
+     "rijen": [
+      [
+       "Middelloonregeling (*)",
+       "1,875%",
+       "1,875%",
+       "1,875%"
+      ],
+      [
+       "Eindloonregeling (*)",
+       "1,657%",
+       "1,657%",
+       "1,657%"
+      ]
+     ],
+     "noot": [
+      "(*) Vanaf 2018 op basis van pensioenrichtleeftijd 68 jaar. Geldt voor regelingen onder het overgangsrecht van art. 38q Wet LB 1964."
+     ]
+    },
+    {
+     "id": "franchises-wtp",
+     "titel": "Franchises Wtp-regelingen",
+     "kop": [
+      "Premiepercentage (art. 18a lid 1 Wet LB 1964)",
+      "2027"
+     ],
+     "rijen": [
+      [
+       "Tot en met 27,216%",
+       "15.883 (v)"
+      ],
+      [
+       "Meer dan 27,216% tot en met 28,608%",
+       "17.932 (v)"
+      ]
+     ],
+     "noot": [
+      "Art. 10aa UBLB 1965. Voor leeftijdsafhankelijke premiestaffels onder het overgangsrecht gelden aparte grenzen per leeftijdsklasse, zie CAP V&A 26-008."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "aow",
+   "titel": "AOW en Anw (jaarbedragen)",
+   "intro": "Jaarbedragen, afgeleid van de maandbedragen in de Rekenregels per 1 januari 2027.",
+   "tabellen": [
+    {
+     "id": "aow-bedragen",
+     "titel": "AOW-bedragen",
+     "kop": [
+      "",
+      "2025",
+      "2026",
+      "2027"
+     ],
+     "rijen": [
+      [
+       "Gehuwd of samenwonend",
+       "13.856",
+       "14.379",
+       "14.919"
+      ],
+      [
+       "Alleenstaand",
+       "20.201",
+       "20.930",
+       "21.715"
+      ]
+     ],
+     "kop_toelichting": "(incl. vakantiegeld, excl. inkomensondersteuning)"
+    },
+    {
+     "id": "anw",
+     "titel": "Anw",
+     "kop": [
+      "",
+      "2025",
+      "2026",
+      "2027"
+     ],
+     "rijen": [
+      [
+       "Nabestaandenuitkering",
+       "20.355",
+       "21.299",
+       "22.125"
+      ]
+     ],
+     "kop_toelichting": "(incl. vakantietoeslag)"
+    }
+   ]
+  },
+  {
+   "id": "arbeid",
+   "titel": "Loon, RVU, werknemersverzekeringen en zorg",
+   "tabellen": [
+    {
+     "id": "rvu",
+     "titel": "Maximumbedragen RVU",
+     "kop": [
+      "",
+      "2025",
+      "2026",
+      "2027"
+     ],
+     "rijen": [
+      [
+       "Per jaar",
+       "27.276",
+       "31.884",
+       "33.264"
+      ],
+      [
+       "Per maand",
+       "2.273",
+       "2.657",
+       "2.772"
+      ]
+     ],
+     "noot": [
+      "Drempelvrijstelling pseudo-eindheffing RVU."
+     ]
+    },
+    {
+     "id": "minimumloon",
+     "titel": "Wettelijk minimumloon",
+     "kop": [
+      "",
+      "2025",
+      "2026",
+      "2027"
+     ],
+     "rijen": [
+      [
+       "Minimumloon per uur",
+       "14,06",
+       "14,99",
+       "15,29"
+      ]
+     ],
+     "kop_toelichting": "(21 jaar of ouder)"
+    },
+    {
+     "id": "wao-wia",
+     "titel": "WAO/WIA",
+     "kop": [
+      "",
+      "2025",
+      "2026",
+      "2027"
+     ],
+     "rijen": [
+      [
+       "Max dagloon (per dag)",
+       "290,67",
+       "309,91",
+       "316,26"
+      ],
+      [
+       "Max dagloon (per jaar)",
+       "75.864",
+       "79.409",
+       "82.543"
+      ],
+      [
+       "Max premieloon werknemersverzekeringen (per jaar)",
+       "75.864",
+       "79.409",
+       "82.543"
+      ]
+     ]
+    },
+    {
+     "id": "zorgverzekering",
+     "titel": "Zorgverzekering",
+     "kop": [
+      "",
+      "2025",
+      "2026",
+      "2027"
+     ],
+     "rijen": [
+      [
+       "Verplicht eigen risico zorgverzekering",
+       "385,00",
+       "385,00",
+       "400,00"
+      ],
+      [
+       "Maximumbijdrageloon Zvw",
+       "75.864",
+       "79.409",
+       "82.543"
+      ],
+      [
+       "Inkomensafhankelijke bijdrage Zvw, normaal tarief",
+       "6,51%",
+       "6,10%",
+       "6,27%"
+      ]
+     ]
+    },
+    {
+     "id": "cpi",
+     "titel": "Consumentenprijsindex",
+     "kop": [
+      "",
+      "2025",
+      "2026",
+      "2027"
+     ],
+     "rijen": [
+      [
+       "Jaarmutatie CPI oktober voorafgaand jaar (bron CBS)",
+       "3,5%",
+       "3,1%",
+       "3,7%"
+      ]
+     ],
+     "noot": [
+      "Volgens CBS. Op basis van de indexcijfers (2025=100) bedraagt de mutatie oktober 2025 tot oktober 2026 3,71%."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uitkeringen",
+   "titel": "Uitkeringsbedragen per 1 januari 2027",
+   "pdf_kop": "Uitkeringsbedragen per 1 januari 2027",
+   "pdf_onderkop": "Minimumloon en daaraan gekoppelde uitkeringen",
+   "intro": "Uit \"Uitkeringsbedragen per 1 januari 2027\" (SZW) en de Rekenregels per 1 januari 2027.",
+   "tabellen": [
+    {
+     "id": "minimumlonen",
+     "titel": "Brutominimumlonen naar leeftijd",
+     "kop": [
+      "Leeftijd",
+      "Staffeling",
+      "Per uur"
+     ],
+     "rijen": [
+      [
+       "Vanaf 21 jaar",
+       "100,0%",
+       "€ 15,29"
+      ],
+      [
+       "20 jaar",
+       "87,5%",
+       "€ 13,38"
+      ],
+      [
+       "19 jaar",
+       "75,0%",
+       "€ 11,47"
+      ],
+      [
+       "18 jaar",
+       "62,5%",
+       "€ 9,56"
+      ],
+      [
+       "17 jaar",
+       "50,0%",
+       "€ 7,65"
+      ],
+      [
+       "16 jaar",
+       "40,0%",
+       "€ 6,12"
+      ],
+      [
+       "15 jaar",
+       "30,0%",
+       "€ 4,59"
+      ]
+     ],
+     "kop_toelichting": "(exclusief vakantietoeslag)",
+     "noot": [
+      "Minimumuurloon per 1 januari 2027: € 15,29 (was € 14,99).",
+      "Bruto referentieminimummaandloon sociale zekerheid: € 2.385,00 (was € 2.337,00)."
+     ]
+    },
+    {
+     "id": "participatiewet",
+     "titel": "Participatiewet",
+     "kop": [
+      "",
+      "Per maand",
+      "Vakantie-uitkering",
+      "Totaal"
+     ],
+     "rijen": [
+      [
+       "Vanaf 21 jaar tot AOW-gerechtigde leeftijd"
+      ],
+      [
+       "Alleenstaanden",
+       "€ 1.375,65",
+       "€ 72,40",
+       "€ 1.448,05"
+      ],
+      [
+       "Gehuwden/samenwonenden",
+       "€ 1.965,20",
+       "€ 103,43",
+       "€ 2.068,63"
+      ],
+      [
+       "Vanaf AOW-gerechtigde leeftijd"
+      ],
+      [
+       "Alleenstaanden",
+       "€ 1.540,69",
+       "€ 81,09",
+       "€ 1.621,78"
+      ],
+      [
+       "Gehuwden/samenwonenden",
+       "€ 2.112,61",
+       "€ 111,19",
+       "€ 2.223,80"
+      ],
+      [
+       "Verblijf in een inrichting"
+      ],
+      [
+       "Alleenstaanden",
+       "€ 435,55",
+       "€ 22,92",
+       "€ 458,47"
+      ],
+      [
+       "Gehuwden/samenwonenden",
+       "€ 677,50",
+       "€ 35,66",
+       "€ 713,16"
+      ]
+     ],
+     "kop_toelichting": "(netto uitkeringen)",
+     "noot": [
+      "Bij verblijf in een inrichting geldt een toeslag van € 111,- (gehuwden/samenwonenden) en € 50,- (alleenstaanden)."
+     ],
+     "groepen": [
+      "Vanaf 21 jaar tot AOW-gerechtigde leeftijd",
+      "Vanaf AOW-gerechtigde leeftijd",
+      "Verblijf in een inrichting"
+     ]
+    },
+    {
+     "id": "vermogensgrenzen-bijstand",
+     "titel": "Vermogensgrenzen bijstand",
+     "kop": [
+      "",
+      "Bedrag"
+     ],
+     "rijen": [
+      [
+       "Gehuwden/samenwonenden en alleenstaande ouders",
+       "€ 16.530,-"
+      ],
+      [
+       "Alleenstaanden",
+       "€ 8.265,-"
+      ],
+      [
+       "Aanvullende vrijstelling vermogen gebonden aan eigen woning",
+       "€ 69.700,-"
+      ]
+     ]
+    },
+    {
+     "id": "ioaw-ioaz",
+     "titel": "IOAW en IOAZ",
+     "kop": [
+      "",
+      "Per maand",
+      "Vakantie-uitkering",
+      "Totaal"
+     ],
+     "rijen": [
+      [
+       "Alleenstaanden",
+       "€ 1.707,96",
+       "€ 136,64",
+       "€ 1.844,60"
+      ],
+      [
+       "Alleenstaanden met medebewoner(s) van 27 jaar of ouder (kostendelersnorm)",
+       "€ 1.110,33",
+       "€ 88,83",
+       "€ 1.199,16"
+      ],
+      [
+       "Gehuwden/samenwonenden",
+       "€ 2.220,66",
+       "€ 177,66",
+       "€ 2.398,32"
+      ]
+     ],
+     "kop_toelichting": "(bruto bedragen)",
+     "noot": [
+      "IOAZ: van het vermogen boven € 181.703,- wordt jaarlijks 4% verrekend met de uitkering.",
+      "IOAZ bij pensioentekort: tot € 178.190,- aan aanvullende pensioenvoorzieningen wordt niet verrekend."
+     ]
+    },
+    {
+     "id": "maximumdagloon",
+     "titel": "WW, WIA, WAO, ZW en IOW",
+     "kop": [
+      "",
+      "2026",
+      "2027"
+     ],
+     "rijen": [
+      [
+       "Maximumdagloon (bruto)",
+       "€ 309,91",
+       "€ 316,26"
+      ]
+     ],
+     "noot": [
+      "Bestaande bruto uitkeringen worden per 1 januari 2027 verhoogd met 2,05%."
+     ]
+    },
+    {
+     "id": "wajong-grondslagen",
+     "titel": "Grondslagen Wajong, WAZ en WAZO-ZEZ",
+     "kop": [
+      "",
+      "Per dag"
+     ],
+     "rijen": [
+      [
+       "Vanaf 21 jaar",
+       "€ 109,66"
+      ],
+      [
+       "20 jaar",
+       "€ 95,95"
+      ],
+      [
+       "19 jaar",
+       "€ 82,24"
+      ],
+      [
+       "18 jaar",
+       "€ 68,54"
+      ]
+     ],
+     "kop_toelichting": "(bruto, excl. vakantietoeslag)",
+     "noot": [
+      "Basisuitkering Wajong: 70% van deze bedragen bij arbeidsvermogen, 75% bij duurzaam geen arbeidsvermogen."
+     ]
+    },
+    {
+     "id": "tegemoetkoming-wajong",
+     "titel": "Tegemoetkoming Wajong onder 21 jaar",
+     "kop": [
+      "",
+      "Per maand"
+     ],
+     "rijen": [
+      [
+       "20 jaar",
+       "€ 14,55"
+      ],
+      [
+       "19 jaar",
+       "€ 24,25"
+      ],
+      [
+       "18 jaar",
+       "€ 25,25"
+      ]
+     ],
+     "kop_toelichting": "(bruto)"
+    },
+    {
+     "id": "tegemoetkoming-anw",
+     "titel": "Tegemoetkoming Anw",
+     "kop": [
+      "",
+      "Per maand"
+     ],
+     "rijen": [
+      [
+       "Tegemoetkoming Anw (bruto)",
+       "€ 22,34"
+      ]
+     ],
+     "noot": [
+      "Op jaarbasis € 268,08."
+     ]
+    }
+   ],
+   "pdf_geen_paginabreuk": true
+  },
+  {
+   "id": "premies",
+   "titel": "Premies en maximumpremieloon",
+   "pdf_kop": "Premies en normbedragen per 1 januari 2027",
+   "pdf_onderkop": "Maximumpremieloon, premiepercentages en normbedragen AOW, Anw, Toeslagenwet en bijstand",
+   "pdf_geen_paginabreuk": true,
+   "intro": "Bijlagen 1 en 2 bij de Rekenregels per 1 januari 2027.",
+   "tabellen": [
+    {
+     "id": "maximumpremieloon",
+     "titel": "Maximumpremieloon en maximumbijdrageloon per 1 januari 2027",
+     "kop": [
+      "",
+      "Bedrag"
+     ],
+     "rijen": [
+      [
+       "Maximumpremieloon werknemersverzekeringen per jaar",
+       "€ 82.543"
+      ],
+      [
+       "Per maand",
+       "€ 6.878,58"
+      ],
+      [
+       "Per 4 weken",
+       "€ 6.349,46"
+      ],
+      [
+       "Per week",
+       "€ 1.587,36"
+      ],
+      [
+       "Per dag",
+       "€ 317,47"
+      ],
+      [
+       "Maximumbijdrageloon Zorgverzekeringswet per jaar",
+       "€ 82.543"
+      ]
+     ]
+    },
+    {
+     "id": "premiepercentages",
+     "titel": "Premiepercentages",
+     "kop": [
+      "",
+      "2026",
+      "2027",
+      "Mutatie"
+     ],
+     "rijen": [
+      [
+       "AOW",
+       "17,9",
+       "17,9",
+       "0"
+      ],
+      [
+       "Anw",
+       "0,1",
+       "0,1",
+       "0"
+      ],
+      [
+       "Wlz",
+       "9,65",
+       "9,65",
+       "0"
+      ],
+      [
+       "Aof-premie hoog tarief",
+       "7,63",
+       "8,03",
+       "0,4"
+      ],
+      [
+       "Aof-premie laag tarief",
+       "6,27",
+       "6,67",
+       "0,4"
+      ],
+      [
+       "Whk-premie (gemiddeld tarief)",
+       "1,52",
+       "1,67",
+       "0,15"
+      ],
+      [
+       "AWf-premie laag tarief",
+       "2,74",
+       "2,74",
+       "0"
+      ],
+      [
+       "AWf-premie hoog tarief",
+       "7,74",
+       "7,74",
+       "0"
+      ],
+      [
+       "Ufo-premie",
+       "0,68",
+       "0,68",
+       "0"
+      ],
+      [
+       "Werkgeversbijdrage kinderopvang",
+       "0,5",
+       "0,5",
+       "0"
+      ],
+      [
+       "Zvw: inkomensafhankelijke bijdrage normaal",
+       "6,1",
+       "6,27",
+       "0,17"
+      ],
+      [
+       "Zvw: inkomensafhankelijke bijdrage verlaagd",
+       "4,85",
+       "5,02",
+       "0,17"
+      ],
+      [
+       "Maximumpremieloon wn-verzekeringen en maximumbijdrageloon Zvw (€ per jaar)",
+       "79.409",
+       "82.543",
+       "3.134"
+      ]
+     ],
+     "kop_toelichting": "(in %, mutatie 2026 → 2027)"
+    }
+   ]
+  },
+  {
+   "id": "normbedragen",
+   "titel": "Normbedragen per 1 januari 2027",
+   "pdf_geen_paginabreuk": true,
+   "intro": "Bijlagen 3 tot en met 6 bij de Rekenregels per 1 januari 2027.",
+   "tabellen": [
+    {
+     "id": "normbedragen-aow",
+     "titel": "Normbedragen AOW per 1 januari 2027",
+     "kop": [
+      "",
+      "Referentieminimumloon",
+      "AOW 50%",
+      "AOW 70%"
+     ],
+     "rijen": [
+      [
+       "Bruto per maand (excl. vakantiegeld)",
+       "€ 2.385,00",
+       "€ 1.163,36",
+       "€ 1.697,79"
+      ],
+      [
+       "Bijdrage Zvw",
+       "n.v.t.",
+       "€ 58,40",
+       "€ 85,23"
+      ],
+      [
+       "Loonheffing",
+       "€ 327,42",
+       "€ 0,00",
+       "€ 0,00"
+      ],
+      [
+       "Netto per maand (excl. vakantiegeld)",
+       "€ 2.057,58",
+       "€ 1.104,96",
+       "€ 1.612,56"
+      ],
+      [
+       "Vakantie-uitkering per maand",
+       "€ 190,80",
+       "€ 79,87",
+       "€ 111,81"
+      ],
+      [
+       "Bijdrage Zvw",
+       "n.v.t.",
+       "€ 4,01",
+       "€ 5,61"
+      ],
+      [
+       "Loonheffing",
+       "€ 67,75",
+       "€ 0,00",
+       "€ 0,00"
+      ],
+      [
+       "Netto vakantie-uitkering per maand",
+       "€ 123,05",
+       "€ 75,86",
+       "€ 106,20"
+      ],
+      [
+       "Totaal netto per maand (incl. vakantiegeld)",
+       "€ 2.180,63",
+       "€ 1.180,82",
+       "€ 1.718,76"
+      ]
+     ],
+     "totaalrij": true
+    },
+    {
+     "id": "normbedragen-anw",
+     "titel": "Normbedragen Anw per 1 januari 2027",
+     "kop": [
+      "",
+      "Referentieminimumloon Anw (*)",
+      "Anw 70% (**)",
+      "Anw 50% (**)",
+      "Anw 30% (***)"
+     ],
+     "rijen": [
+      [
+       "Bruto per maand (excl. vakantiegeld)",
+       "€ 2.385,00",
+       "€ 1.709,49",
+       "€ 1.104,21",
+       "€ 715,50"
+      ],
+      [
+       "Bijdrage Zvw",
+       "n.v.t.",
+       "n.v.t.",
+       "n.v.t.",
+       "n.v.t."
+      ],
+      [
+       "Loonheffing",
+       "€ 439,42",
+       "€ 347,58",
+       "€ 131,42",
+       "€ 0,00"
+      ],
+      [
+       "Netto per maand (excl. vakantiegeld)",
+       "€ 1.945,58",
+       "€ 1.361,91",
+       "€ 972,79",
+       "€ 715,50"
+      ],
+      [
+       "Vakantie-uitkering per maand",
+       "€ 190,80",
+       "€ 134,26",
+       "€ 95,90",
+       "€ 57,24"
+      ],
+      [
+       "Bijdrage Zvw",
+       "n.v.t.",
+       "n.v.t.",
+       "n.v.t.",
+       "n.v.t."
+      ],
+      [
+       "Loonheffing",
+       "€ 67,75",
+       "€ 48,12",
+       "€ 34,37",
+       "€ 0,00"
+      ],
+      [
+       "Netto vakantie-uitkering per maand",
+       "€ 123,05",
+       "€ 86,14",
+       "€ 61,53",
+       "€ 57,24"
+      ],
+      [
+       "Totaal netto per maand (incl. vakantiegeld)",
+       "€ 2.068,63",
+       "€ 1.448,05",
+       "€ 1.034,32",
+       "€ 772,74"
+      ]
+     ],
+     "noot": [
+      "(*) In de berekening van het netto referentieminimumloon Anw wordt uitgegaan van 1,575 keer de algemene heffingskorting.",
+      "(**) Exclusief de tegemoetkoming aan Anw-gerechtigden.",
+      "(***) De bruto Anw 30%-bedragen zijn gekoppeld aan het bruto minimumloon."
+     ],
+     "totaalrij": true
+    },
+    {
+     "id": "normbedragen-toeslagenwet",
+     "titel": "Normbedragen Toeslagenwet per 1 januari 2027",
+     "kop": [
+      "",
+      "Gehuwden",
+      "Alleenstaand vanaf 21 jaar",
+      "Kostendeler vanaf 21 jaar"
+     ],
+     "rijen": [
+      [
+       "Bruto per dag (excl. vakantiegeld)",
+       "€ 109,66",
+       "€ 78,53",
+       "€ 51,05"
+      ],
+      [
+       "Bijdrage Zvw",
+       "€ 0,00",
+       "€ 0,00",
+       "€ 0,00"
+      ],
+      [
+       "Loonheffing",
+       "€ 27,17",
+       "€ 15,98",
+       "€ 6,11"
+      ],
+      [
+       "Netto per dag (excl. vakantiegeld)",
+       "€ 82,48",
+       "€ 62,55",
+       "€ 44,94"
+      ],
+      [
+       "Vakantie-uitkering per maand",
+       "€ 190,80",
+       "€ 136,65",
+       "€ 88,83"
+      ],
+      [
+       "Bijdrage Zvw",
+       "€ 0,00",
+       "€ 0,00",
+       "€ 0,00"
+      ],
+      [
+       "Loonheffing",
+       "€ 68,38",
+       "€ 48,98",
+       "€ 31,84"
+      ],
+      [
+       "Netto vakantie-uitkering per maand",
+       "€ 122,42",
+       "€ 87,67",
+       "€ 56,99"
+      ],
+      [
+       "Totaal netto per maand (incl. vakantiegeld)",
+       "€ 1.916,34",
+       "€ 1.448,12",
+       "€ 1.034,33"
+      ]
+     ],
+     "noot": [
+      "Kostendeler: alleen medebewoners van 27 jaar of ouder tellen mee."
+     ],
+     "totaalrij": true
+    },
+    {
+     "id": "normbedragen-toeslagenwet-jongeren",
+     "titel": "Normbedragen Toeslagenwet jongeren per 1 januari 2027",
+     "kop": [
+      "",
+      "Alleenstaand 20 jaar",
+      "Alleenstaand 19 jaar",
+      "Alleenstaand 18 jaar"
+     ],
+     "rijen": [
+      [
+       "Bruto per dag (excl. vakantiegeld)",
+       "€ 67,59",
+       "€ 57,26",
+       "€ 47,05"
+      ],
+      [
+       "Bijdrage Zvw",
+       "€ 0,00",
+       "€ 0,00",
+       "€ 0,00"
+      ],
+      [
+       "Loonheffing",
+       "€ 12,04",
+       "€ 8,34",
+       "€ 4,70"
+      ],
+      [
+       "Netto per dag (excl. vakantiegeld)",
+       "€ 55,54",
+       "€ 48,92",
+       "€ 42,34"
+      ],
+      [
+       "Vakantie-uitkering per maand",
+       "€ 117,61",
+       "€ 99,64",
+       "€ 81,87"
+      ],
+      [
+       "Bijdrage Zvw",
+       "€ 0,00",
+       "€ 0,00",
+       "€ 0,00"
+      ],
+      [
+       "Loonheffing",
+       "€ 42,15",
+       "€ 35,71",
+       "€ 29,34"
+      ],
+      [
+       "Netto vakantie-uitkering per maand",
+       "€ 75,46",
+       "€ 63,93",
+       "€ 52,53"
+      ],
+      [
+       "Totaal netto per maand (incl. vakantiegeld)",
+       "€ 1.283,46",
+       "€ 1.127,92",
+       "€ 973,45"
+      ]
+     ],
+     "totaalrij": true
+    },
+    {
+     "id": "feitelijke-bedragen-aow-anw",
+     "titel": "Feitelijke bedragen AOW/Anw per 1 januari 2027",
+     "kop": [
+      "",
+      "Per maand",
+      "Vakantie-uitkering"
+     ],
+     "rijen": [
+      [
+       "AOW"
+      ],
+      [
+       "Alleenstaande",
+       "€ 1.697,79",
+       "€ 111,81"
+      ],
+      [
+       "Gehuwde/samenwonende",
+       "€ 1.163,36",
+       "€ 79,87"
+      ],
+      [
+       "Gehuwde, ingegaan vóór 1-2-1994, met partner jonger dan AOW-leeftijd",
+       "€ 1.697,79",
+       "€ 111,81"
+      ],
+      [
+       "Maximale AOW-toeslag, ingegaan vóór 1-2-1994 (*)",
+       "€ 628,93",
+       "–"
+      ],
+      [
+       "Maximale AOW-toeslag, ingegaan na 1-2-1994 (*)",
+       "€ 1.163,36",
+       "–"
+      ],
+      [
+       "Anw"
+      ],
+      [
+       "Nabestaandenuitkering (70%)",
+       "€ 1.709,49",
+       "€ 134,26"
+      ],
+      [
+       "Kostendelersnorm (50%)",
+       "€ 1.104,21",
+       "€ 95,90"
+      ],
+      [
+       "Verzorgingsuitkering (50%)",
+       "€ 1.104,21",
+       "€ 95,90"
+      ],
+      [
+       "Nabestaanden met AWW vóór 1-7-1996 (30%)",
+       "€ 715,50",
+       "€ 57,24"
+      ],
+      [
+       "Wezenuitkering tot 10 jaar",
+       "€ 547,04",
+       "€ 42,96"
+      ],
+      [
+       "Wezenuitkering van 10 tot 16 jaar",
+       "€ 820,56",
+       "€ 64,44"
+      ],
+      [
+       "Wezenuitkering van 16 tot 21 jaar",
+       "€ 1.094,07",
+       "€ 85,93"
+      ]
+     ],
+     "kop_toelichting": "(bruto maandbedragen)",
+     "noot": [
+      "(*) De AOW-toeslag is een extra bedrag voor wie vóór 2015 AOW ontving en een jongere partner heeft die nog geen AOW ontvangt, bij geen of weinig inkomen van de partner. Sinds 2015 gesloten voor nieuwe instroom."
+     ],
+     "groepen": [
+      "AOW",
+      "Anw"
+     ]
+    },
+    {
+     "id": "bijstandsnorm-pensioengerechtigden",
+     "titel": "Bijstandsnorm pensioengerechtigden",
+     "kop": [
+      "",
+      "Per maand",
+      "Vakantie-uitkering"
+     ],
+     "rijen": [
+      [
+       "Gehuwden, beide echtgenoten pensioengerechtigd",
+       "€ 2.112,61",
+       "€ 111,19"
+      ],
+      [
+       "Alleenstaande en alleenstaande ouder",
+       "€ 1.540,69",
+       "€ 81,09"
+      ]
+     ],
+     "kop_toelichting": "(netto maandbedragen)"
+    }
+   ]
+  }
+ ],
+ "bronnen": [
+  {
+   "tekst": "CAP V&A 26-008: voorlopige AOW-franchises, art. 10aa UBLB en maximum pensioengevend loon 2027 (11 december 2026)",
+   "url": "https://centraalaanspreekpuntpensioenen.belastingdienst.nl/publicaties/va-26-008-v261211/"
+  },
+  {
+   "tekst": "SZW: Rekenregels per 1 januari 2027 (8 december 2026)",
+   "url": "https://www.rijksoverheid.nl/documenten/regelingen/2026/12/08/rekenregels-per-1-januari-2027"
+  },
+  {
+   "tekst": "SZW: Bijlagen rekenregels per 1 januari 2027",
+   "url": "https://www.rijksoverheid.nl/documenten/regelingen/2026/12/08/bijlagen-rekenregels-per-1-januari-2027"
+  },
+  {
+   "tekst": "SZW: Uitkeringsbedragen per 1 januari 2027",
+   "url": "https://open.overheid.nl/details/4911f8db-7140-4cbf-b3b4-eaed31c9fb22"
+  },
+  {
+   "tekst": "CBS: Consumentenprijzen, CPI 2025=100",
+   "url": "https://www.cbs.nl/nl-nl/cijfers/detail/86141NED"
+  },
+  {
+   "tekst": "CBS: Inflatie stijgt naar 3,7 procent in oktober",
+   "url": "https://www.cbs.nl/nl-nl/nieuws/2026/46/inflatie-stijgt-naar-3-7-procent-in-oktober"
+  },
+  {
+   "tekst": "AWVN: Overzicht veranderende wet- en regelgeving 2027 (drempelvrijstelling RVU)",
+   "url": "https://www.awvn.nl/publicaties/overzicht-veranderende-wet-en-regelgeving-2027/"
+  }
+ ],
+ "wijzigingen": [
+  {
+   "datum": "2026-12-18",
+   "tekst": "Eerste versie, cijfers voor 2027 gecontroleerd aan de hand van de bronnen."
+  }
+ ]
+}

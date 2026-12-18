@@ -31,4 +31,10 @@ Andere alinea's in een rubriek gelden als toelichting. Het item-id voor directe 
 
 ## Kerncijfers
 
-`/kerncijfers/` bevat het overzicht "Kerncijfers 2027" (fiscale en sociale kerncijfers, uitkeringsbedragen en normbedragen per 1 januari 2027), met de pdf `/kerncijfers/Kerncijfers-2027.pdf` om te downloaden. De cijfers voor 2027 zijn op 18 december 2026 gecontroleerd aan de hand van CAP V&A 26-008, de Rekenregels per 1 januari 2027 (met bijlagen), "Uitkeringsbedragen per 1 januari 2027" van SZW, CBS en AWVN (RVU). Bedragen die het CAP voorlopig noemt, hebben het label "voorlopig".
+`/kerncijfers/` toont het overzicht "Kerncijfers 2027" (fiscale en sociale kerncijfers, uitkeringsbedragen en normbedragen), met een pdf om te downloaden.
+
+- Alle cijfers staan in `kerncijfers/data.json`. Pas alleen dat bestand aan en draai daarna `python3 tools/kerncijfers.py` (vereist reportlab). Het script maakt `kerncijfers/index.html` en de pdf opnieuw. De opmaak van de pagina staat in `tools/kerncijfers.css`.
+- Een bedrag dat eindigt op ` (v)` is voorlopig: de pagina toont het label "voorlopig", de pdf "(v)". Wordt een bedrag definitief, haal dan ` (v)` weg en pas de noot aan.
+- Werk bij elke wijziging `stand` bij, vul `bronnen` aan en voeg een regel toe aan `wijzigingen` (datum en wat er veranderde).
+- Elke tabel heeft een id; de tabel is bereikbaar via `/kerncijfers/#t-<id>`. De zoekpagina doorzoekt de tabellen via `data.json`.
+- Voor een nieuw jaar: kopieer de opzet, pas `jaar`, `titel`, `pdf` en de kolommen aan en schuif de jaarkolommen een jaar op.

@@ -184,7 +184,7 @@
       "@keyframes pnflash{0%{background:#F6E7C4;}100%{background:transparent;}}",
       ".pn-tabs{position:fixed;left:0;right:0;bottom:0;z-index:50;background:#fff;border-top:1px solid " + C.line + ";box-shadow:0 -2px 8px rgba(12,35,64,.06);}",
       ".pn-tabs nav{max-width:720px;margin:0 auto;display:flex;}",
-      ".pn-tabs a{flex:1;text-align:center;padding:8px 2px 9px 2px;font-size:11px;color:" + C.muted + ";text-decoration:none;font-family:Arial,Helvetica,sans-serif;}",
+      ".pn-tabs a{flex:1;min-width:0;text-align:center;padding:8px 1px 9px 1px;font-size:10.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:" + C.muted + ";text-decoration:none;font-family:Arial,Helvetica,sans-serif;}",
       ".pn-tabs a svg{display:block;margin:0 auto 2px auto;width:20px;height:20px;}",
       ".pn-tabs a.pn-cur{color:" + C.navy + ";font-weight:bold;}",
       ".pn-tabs a.pn-cur svg{stroke:" + C.gold + ";}",
@@ -209,10 +209,11 @@
     zoek: '<circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/>',
     agenda: '<rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/>',
     bewaard: '<path d="M7 4h10v16l-5-4-5 4z"/>',
+    cijfers: '<rect x="4" y="4" width="16" height="16" rx="2"/><path d="M4 10h16M4 15h16M10 10v10"/>',
     archief: '<rect x="4" y="4" width="16" height="5" rx="1"/><path d="M5 9v10h14V9M10 13h4"/>'
   };
   function tabs(cur) {
-    var items = [["week", "Deze week", "/"], ["zoek", "Zoeken", "/zoeken/"], ["agenda", "Agenda", "/agenda/"], ["bewaard", "Bewaard", "/bewaard/"], ["archief", "Archief", "/"]];
+    var items = [["week", "Deze week", "/"], ["zoek", "Zoeken", "/zoeken/"], ["agenda", "Agenda", "/agenda/"], ["cijfers", "Kerncijfers", "/kerncijfers/"], ["bewaard", "Bewaard", "/bewaard/"], ["archief", "Archief", "/"]];
     var div = document.createElement("div");
     div.className = "pn-tabs";
     div.innerHTML = "<nav>" + items.map(function (t) {
@@ -431,6 +432,7 @@
     else if (/^\/zoeken\//.test(path)) tabs("zoek");
     else if (/^\/agenda\//.test(path)) tabs("agenda");
     else if (/^\/bewaard\//.test(path)) tabs("bewaard");
+    else if (/^\/kerncijfers\//.test(path)) tabs("cijfers");
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init); else init();
 })();

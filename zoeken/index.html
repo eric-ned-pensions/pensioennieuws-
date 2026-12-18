@@ -169,6 +169,18 @@ mark{background:#F6E7C4;color:inherit;padding:0 1px;}
             hay: norm(txt + " " + lk.map(function (l) { return l.text + " " + l.href; }).join(" ")) });
         });
       });
+      return fetch("/kerncijfers/data.json", { cache: "no-cache" }).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }).then(function (kc) {
+        if (kc) {
+          kc.secties.forEach(function (sec) {
+            sec.tabellen.forEach(function (t) {
+              var txt = t.rijen.map(function (r) { return r.join(" "); }).join(" | ") + " " + (t.noot || []).join(" ");
+              txt = txt.replace(/ \(v\)/g, " (voorlopig)");
+              rubs["Kerncijfers"] = 1;
+              ITEMS.push({ url: "/kerncijfers/", week: kc.titel, rubric: "Kerncijfers", id: "t-" + t.id, title: kc.titel + ": " + t.titel + (t.kop_toelichting ? " " + t.kop_toelichting : ""),
+                meta: sec.titel, text: txt, links: [], labels: [], hay: norm(kc.titel + " kerncijfers " + t.titel + " " + sec.titel + " " + txt) });
+            });
+          });
+        }
       Object.keys(rubs).forEach(function (k) {
         var o = document.createElement("option"); o.value = k; o.textContent = k; rubEl.appendChild(o);
       });
@@ -183,6 +195,7 @@ mark{background:#F6E7C4;color:inherit;padding:0 1px;}
       READY = true;
       run();
       if (!qEl.value) qEl.focus();
+      });
     }).catch(function () {
       status.textContent = "De edities konden niet worden geladen. Probeer het later opnieuw.";
     });

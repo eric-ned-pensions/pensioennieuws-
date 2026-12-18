@@ -143,7 +143,7 @@ def bouw_pdf():
     def breedtes(t):
         n = len(t["kop"]) - 1
         jaren = all(re.fullmatch(r"\d{4}", k) for k in t["kop"][1:])
-        cw = 72 if (jaren or n >= 4) else (96 if n == 3 else 100)
+        cw = (95 if n <= 2 else 72) if jaren else (72 if n >= 4 else (96 if n == 3 else 100))
         return [W - n * cw] + [cw] * n
 
     def kopcel(k):

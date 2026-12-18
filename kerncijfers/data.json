@@ -2,7 +2,7 @@
  "jaar": 2027,
  "stand": "2026-12-18",
  "titel": "Kerncijfers 2027",
- "ondertitel": "Fiscale en sociale kerncijfers, uitkeringsbedragen en normbedragen per 1 januari 2027",
+ "ondertitel": "Fiscale en sociale kerncijfers, fiscale cijfers, uitkeringsbedragen en normbedragen per 1 januari 2027",
  "pdf": "Kerncijfers-2027.pdf",
  "toelichting": "Een bedrag met \"(v)\" is voorlopig: het CAP noemt het voorlopig, onder voorbehoud van de definitieve vaststelling van de AOW-uitkeringen. De cijfers voor 2027 zijn gecontroleerd aan de hand van de bronnen onderaan. De kolommen 2025 en 2026 zijn ter vergelijking opgenomen. Bedragen in euro's, jaarbedragen afgerond op hele euro's.",
  "secties": [
@@ -302,6 +302,388 @@
    ]
   },
   {
+   "id": "fiscaal",
+   "titel": "Fiscale cijfers 2027",
+   "pdf_kop": "Fiscale cijfers 2027",
+   "pdf_onderkop": "Lijfrente, loonheffing, inkomstenbelasting, heffingskortingen en arbeidsvoorwaarden",
+   "intro": "Uit \"Belangrijkste wijzigingen belastingen 2027\" (Eindejaarsbericht van het ministerie van Financiën, december 2026).",
+   "tabellen": [
+    {
+     "id": "lijfrente",
+     "titel": "Lijfrente en oudedagsvoorziening",
+     "kop": [
+      "",
+      "2026",
+      "2027"
+     ],
+     "rijen": [
+      [
+       "Maximale jaarruimte (% van premiegrondslag)",
+       "30,0%",
+       "30,0%"
+      ],
+      [
+       "Maximale jaarruimte",
+       "€ 35.589",
+       "€ 35.373"
+      ],
+      [
+       "Maximale reserveringsruimte",
+       "€ 42.753",
+       "€ 43.418"
+      ],
+      [
+       "Franchisebedrag premiegrondslag",
+       "€ 19.172",
+       "€ 19.892"
+      ],
+      [
+       "Inkomensgrens box 1 voor premiegrondslag (*)",
+       "€ 137.800",
+       "€ 137.800"
+      ],
+      [
+       "Maximale jaaruitkering tijdelijke oudedagslijfrente",
+       "€ 27.192",
+       "€ 27.615"
+      ],
+      [
+       "Maximaal bedrag afkoop lijfrente vrij van revisierente",
+       "€ 5.513",
+       "€ 5.599"
+      ]
+     ],
+     "noot": [
+      "(*) De aftoppingsgrens van € 137.800 blijft ook van 2028 tot en met 2032 gelijk."
+     ]
+    },
+    {
+     "id": "lijfrente-stakende-ondernemers",
+     "titel": "Maximale extra lijfrentepremieaftrek stakende ondernemers",
+     "kop": [
+      "",
+      "2026",
+      "2027"
+     ],
+     "rijen": [
+      [
+       "Staking ten hoogste 5 jaar vóór AOW-leeftijd, bij 45% of meer arbeidsongeschiktheid (uitkering binnen 6 maanden) of door overlijden",
+       "€ 574.867",
+       "€ 583.806"
+      ],
+      [
+       "Staking tussen 15 en 5 jaar vóór AOW-leeftijd, of bij direct ingaande lijfrente-uitkeringen",
+       "€ 287.445",
+       "€ 291.915"
+      ],
+      [
+       "Overige gevallen",
+       "€ 143.732",
+       "€ 145.967"
+      ]
+     ]
+    },
+    {
+     "id": "loonheffing",
+     "titel": "Loonheffing: RVU, vertrekvergoedingen en dga",
+     "kop": [
+      "",
+      "2026",
+      "2027"
+     ],
+     "rijen": [
+      [
+       "RVU-drempelvrijstelling (per maand)",
+       "€ 2.657",
+       "€ 2.772"
+      ],
+      [
+       "Tarief pseudo-eindheffing RVU",
+       "57,7%",
+       "64,0%"
+      ],
+      [
+       "Pseudo-eindheffing hoge vertrekvergoedingen, grensbedrag",
+       "€ 700.000",
+       "€ 718.000"
+      ],
+      [
+       "Gebruikelijk loon dga, normbedrag",
+       "€ 58.000",
+       "€ 60.000"
+      ]
+     ]
+    },
+    {
+     "id": "box1-jonger",
+     "titel": "Box 1: jonger dan AOW-leeftijd",
+     "kop": [
+      "",
+      "2026",
+      "2027"
+     ],
+     "rijen": [
+      [
+       "Bovengrens 1e schijf",
+       "€ 38.883",
+       "€ 39.337"
+      ],
+      [
+       "Bovengrens 2e schijf (aanvang toptarief)",
+       "€ 78.426",
+       "€ 80.819"
+      ],
+      [
+       "Gecombineerd tarief 1e schijf",
+       "35,75%",
+       "35,84%"
+      ],
+      [
+       "Tarief 2e schijf",
+       "37,56%",
+       "38,02%"
+      ],
+      [
+       "Toptarief",
+       "49,50%",
+       "49,50%"
+      ],
+      [
+       "Maximaal aftrektarief (o.a. hypotheekrente)",
+       "37,56%",
+       "38,02%"
+      ]
+     ]
+    },
+    {
+     "id": "box1-aow",
+     "titel": "Box 1: AOW-leeftijd bereikt",
+     "kop": [
+      "",
+      "2026",
+      "2027"
+     ],
+     "rijen": [
+      [
+       "Bovengrens 1e schijf, geboren in of na 1946",
+       "€ 38.883",
+       "€ 39.337"
+      ],
+      [
+       "Bovengrens 1e schijf, geboren vóór 1946",
+       "€ 41.123",
+       "€ 41.763"
+      ],
+      [
+       "Bovengrens 2e schijf (aanvang toptarief)",
+       "€ 78.426",
+       "€ 80.819"
+      ],
+      [
+       "Gecombineerd tarief 1e schijf",
+       "17,85%",
+       "17,94%"
+      ],
+      [
+       "Tarief 2e schijf",
+       "37,56%",
+       "38,02%"
+      ],
+      [
+       "Toptarief",
+       "49,50%",
+       "49,50%"
+      ]
+     ]
+    },
+    {
+     "id": "box3",
+     "titel": "Box 3: sparen en beleggen",
+     "kop": [
+      "",
+      "2026",
+      "2027"
+     ],
+     "rijen": [
+      [
+       "Heffingvrij vermogen",
+       "€ 59.357",
+       "€ 60.280"
+      ],
+      [
+       "Belastingtarief",
+       "36%",
+       "36%"
+      ],
+      [
+       "Forfaitair rendement banktegoeden (*)",
+       "1,28%",
+       "1,27%"
+      ],
+      [
+       "Forfaitair rendement overige bezittingen",
+       "6,00%",
+       "6,38%"
+      ],
+      [
+       "Forfaitair rendement schulden (*)",
+       "2,70%",
+       "2,85%"
+      ]
+     ],
+     "noot": [
+      "(*) Zoals gebruikt in de voorlopige aangifte inkomstenbelasting."
+     ]
+    },
+    {
+     "id": "heffingskortingen",
+     "titel": "Heffingskortingen",
+     "kop": [
+      "",
+      "2026",
+      "2027"
+     ],
+     "rijen": [
+      [
+       "Algemene heffingskorting"
+      ],
+      [
+       "Maximaal (jonger dan AOW-leeftijd)",
+       "€ 3.115",
+       "€ 3.164"
+      ],
+      [
+       "Maximaal (AOW-leeftijd bereikt)",
+       "€ 1.556",
+       "€ 1.585"
+      ],
+      [
+       "Start afbouw vanaf inkomen",
+       "€ 29.736",
+       "€ 30.910"
+      ],
+      [
+       "Nihil bij inkomen",
+       "€ 78.426",
+       "€ 80.819"
+      ],
+      [
+       "Afbouwpercentage (jonger / AOW-leeftijd bereikt)",
+       "6,398% / 3,195%",
+       "6,340% / 3,174%"
+      ],
+      [
+       "Arbeidskorting"
+      ],
+      [
+       "Maximaal (jonger dan AOW-leeftijd)",
+       "€ 5.685",
+       "€ 5.791"
+      ],
+      [
+       "Maximaal (AOW-leeftijd bereikt)",
+       "€ 2.840",
+       "€ 2.900"
+      ],
+      [
+       "Start afbouw vanaf inkomen",
+       "€ 45.592",
+       "€ 47.784"
+      ],
+      [
+       "Nihil bij inkomen",
+       "€ 132.920",
+       "€ 136.740"
+      ],
+      [
+       "Ouderenkorting"
+      ],
+      [
+       "Ouderenkorting onder inkomensgrens",
+       "€ 2.067",
+       "€ 2.100"
+      ],
+      [
+       "Inkomensgrens ouderenkorting",
+       "€ 46.002",
+       "€ 46.718"
+      ],
+      [
+       "Ouderenkorting nihil bij inkomen",
+       "€ 59.782",
+       "€ 60.718"
+      ],
+      [
+       "Alleenstaande ouderenkorting",
+       "€ 540",
+       "€ 549"
+      ]
+     ],
+     "groepen": [
+      "Algemene heffingskorting",
+      "Arbeidskorting",
+      "Ouderenkorting"
+     ]
+    },
+    {
+     "id": "arbeidsvoorwaarden",
+     "titel": "Arbeidsvoorwaarden",
+     "kop": [
+      "",
+      "2026",
+      "2027"
+     ],
+     "rijen": [
+      [
+       "Werkkostenregeling: vrije ruimte tot fiscale loonsom van € 400.000",
+       "2,00%",
+       "2,16%"
+      ],
+      [
+       "Werkkostenregeling: vrije ruimte boven € 400.000",
+       "1,18%",
+       "1,18%"
+      ],
+      [
+       "Maximale onbelaste vergoeding zakelijke km (*)",
+       "€ 0,25",
+       "€ 0,25"
+      ],
+      [
+       "Onbelaste thuiswerkvergoeding per dag",
+       "€ 2,45",
+       "€ 2,50"
+      ],
+      [
+       "Normbedrag maaltijden",
+       "€ 4,05",
+       "€ 4,15"
+      ],
+      [
+       "Algemeen bijtellingspercentage auto van de zaak",
+       "22%",
+       "22%"
+      ],
+      [
+       "Bijtelling nulemissieauto (tot cataloguswaarde € 30.000)",
+       "18%",
+       "20%"
+      ],
+      [
+       "Pseudo-eindheffing fossiele personenauto's (% cataloguswaarde) (**)",
+       "–",
+       "12,0%"
+      ]
+     ],
+     "noot": [
+      "(*) Met terugwerkende kracht per 1 januari 2026 verhoogd van € 0,23 naar € 0,25.",
+      "(**) Nieuw per 2027; voor auto's die vóór 2027 voor het eerst ter beschikking zijn gesteld geldt een uitzondering tot 1 januari 2031."
+     ]
+    }
+   ],
+   "pdf_geen_paginabreuk": true
+  },
+  {
    "id": "uitkeringen",
    "titel": "Uitkeringsbedragen per 1 januari 2027",
    "pdf_kop": "Uitkeringsbedragen per 1 januari 2027",
@@ -571,8 +953,7 @@
       "Op jaarbasis € 268,08."
      ]
     }
-   ],
-   "pdf_geen_paginabreuk": true
+   ]
   },
   {
    "id": "premies",
@@ -1117,6 +1498,10 @@
    "url": "https://centraalaanspreekpuntpensioenen.belastingdienst.nl/publicaties/va-26-008-v261211/"
   },
   {
+   "tekst": "Ministerie van Financiën: Belangrijkste wijzigingen belastingen 2027 (Eindejaarsbericht financiën 2027, december 2026)",
+   "url": "https://open.overheid.nl/overheid/openbaarmakingen/api/v0/attachment/069a9693-c0ec-4c94-ac6e-249532632171"
+  },
+  {
    "tekst": "SZW: Rekenregels per 1 januari 2027 (8 december 2026)",
    "url": "https://www.rijksoverheid.nl/documenten/regelingen/2026/12/08/rekenregels-per-1-januari-2027"
   },
@@ -1145,6 +1530,10 @@
   {
    "datum": "2026-12-18",
    "tekst": "Eerste versie, cijfers voor 2027 gecontroleerd aan de hand van de bronnen."
+  },
+  {
+   "datum": "2026-12-18",
+   "tekst": "Onderdeel \"Fiscale cijfers 2027\" toegevoegd (lijfrente, loonheffing, box 1, box 3, heffingskortingen en arbeidsvoorwaarden), gecontroleerd aan de hand van het Eindejaarsbericht van het ministerie van Financiën."
   }
  ]
 }

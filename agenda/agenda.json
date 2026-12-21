@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-18",
+ "bijgewerkt": "2026-12-21",
  "items": [
   {
    "date": "2026-12-29",
@@ -94,7 +94,10 @@
    "source": {
     "text": "Stcrt. 2026, 39144",
     "href": "https://zoek.officielebekendmakingen.nl/stcrt-2026-39144.html"
-   }
+   },
+   "edition": "/2026/week-51/",
+   "item": "besluit-tot-wijziging-en-gedeeltelijke-intrekking-verplichtstelling-oak-pensioen",
+   "item_title": "Besluit tot wijziging en gedeeltelijke intrekking verplichtstelling Oak Pensioen"
   },
   {
    "date": "2027-01-01",
@@ -153,6 +156,34 @@
    }
   },
   {
+   "date": "2027-01-01",
+   "title": "Appa-pensioenen 3,27% hoger, tijdelijke regels 2027",
+   "category": "Wetgeving",
+   "type": "ingang",
+   "note": "Opgebouwde en ingegane Appa-pensioenen stijgen met 3,27%. Voor 2027 gelden een franchise van € 19.900 en een maximale pensioengrondslag van € 117.900, met terugwerkende kracht via het wetsvoorstel over de overdracht aan ABP.",
+   "edition": "/2026/week-51/",
+   "item": "appa-pensioenen-per-1-januari-2027-met-3-27-verhoogd-tijdelijke-regels-voor-2027",
+   "item_title": "Appa-pensioenen per 1 januari 2027 met 3,27% verhoogd, tijdelijke regels voor 2027",
+   "source": {
+    "text": "Circulaire BZK 17 december 2026",
+    "href": "https://www.politiekeambtsdragers.nl/documenten/2026/12/17/circulaire-aanpassing-appa-pensioenen-en-inhoudingen"
+   }
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Goedkeuringen afwijkende referteperiode vervallen",
+   "category": "Wetgeving",
+   "type": "ingang",
+   "note": "De onderdelen 3.10 en 3.11 van het Verzamelbesluit pensioenen vervallen wanneer artikel 10b UBLB wordt aangepast.",
+   "edition": "/2026/week-51/",
+   "item": "verzamelbesluit-pensioenen-tijdelijke-goedkeuringen-voor-de-transitie",
+   "item_title": "Verzamelbesluit pensioenen: tijdelijke goedkeuringen voor de transitie",
+   "source": {
+    "text": "Stcrt. 2026, 40994",
+    "href": "https://zoek.officielebekendmakingen.nl/stcrt-2026-40994.html"
+   }
+  },
+  {
    "date": "2027-01-08",
    "title": "Laatste dag zienswijze Bpf Detailhandel",
    "category": "Bedrijfstakpensioenfondsen",
@@ -167,6 +198,34 @@
    }
   },
   {
+   "date": "2027-01-12",
+   "title": "Inbreng nader schriftelijk overleg koopkrachtinstrumenten Eerste Kamer",
+   "category": "Wetgeving",
+   "type": "deadline",
+   "note": "De Eerste Kamercommissie SZW biedt op deze datum gelegenheid voor inbreng over 36 067, CX.",
+   "edition": "/2026/week-51/",
+   "item": "parlementaire-stand-van-zaken",
+   "item_title": "Parlementaire stand van zaken",
+   "source": {
+    "text": "Korte aantekening commissie SZW Eerste Kamer",
+    "href": "https://www.eerstekamer.nl/korteaantekening/20261215_szw?dossier=vlrpnplil6xz"
+   }
+  },
+  {
+   "date": "2027-01-22",
+   "title": "ABP betaalt eerste pensioen na de overstap",
+   "category": "Wtp-transitie",
+   "type": "uitvoering",
+   "note": "ABP betaalt in januari 2027 op 22 januari, een dag na de AOW-betaling door de SVB.",
+   "edition": "/2026/week-51/",
+   "item": "abp-betaalt-pensioen-in-januari-2027-een-dag-na-de-aow",
+   "item_title": "ABP betaalt pensioen in januari 2027 een dag na de AOW",
+   "source": {
+    "text": "Bericht ABP",
+    "href": "https://www.abp.nl/nieuws-en-pers/nieuws/2026/december/betaaldatum-pensioen-in-januari-2027--een-dag-later-dan-de-aow"
+   }
+  },
+  {
    "date": "2027-02-26",
    "title": "Transitierapportage verzekeraars en ppi's bij DNB",
    "category": "Toezicht",
@@ -175,6 +234,51 @@
    "source": {
     "text": "DNB-bericht 16 december 2026",
     "href": "https://www.dnb.nl/nieuws-voor-de-sector/toezicht-2026/q4/transitienieuws-transitierapportage-voor-verzekeraars-en-ppi-s-2027-uiterlijk-26-februari/"
+   },
+   "edition": "/2026/week-51/",
+   "item": "dnb-transitierapportage-verzekeraars-en-ppi-s-2027-uiterlijk-26-februari",
+   "item_title": "DNB: transitierapportage verzekeraars en ppi's 2027 uiterlijk 26 februari"
+  },
+  {
+   "date": "2027-04-01",
+   "title": "Pensioenfonds Detailhandel betaalt nieuwe uitkering",
+   "category": "Wtp-transitie",
+   "type": "uitvoering",
+   "note": "In april 2027 volgt de nieuwe uitkering met nabetaling over januari tot en met maart. De exacte betaaldatum staat niet in het fondsbericht.",
+   "edition": "/2026/week-51/",
+   "item": "pensioenfonds-detailhandel-betaalt-nieuwe-uitkering-vanaf-april-2027",
+   "item_title": "Pensioenfonds Detailhandel betaalt nieuwe uitkering vanaf april 2027",
+   "source": {
+    "text": "Bericht Pensioenfonds Detailhandel",
+    "href": "https://pensioenfondsdetailhandel.nl/nieuws/nieuwe-pensioenuitkering-april-2027"
+   }
+  },
+  {
+   "date": "2027-05-31",
+   "title": "Peildatum financiële positie PGB voor overstap",
+   "category": "Wtp-transitie",
+   "type": "peildatum",
+   "note": "De financiële situatie van PGB op deze datum bepaalt de hoogte van het nieuwe pensioen.",
+   "edition": "/2026/week-51/",
+   "item": "pensioenfonds-pgb-kiest-1-juni-2027-als-nieuwe-overstapdatum",
+   "item_title": "Pensioenfonds PGB kiest 1 juni 2027 als nieuwe overstapdatum",
+   "source": {
+    "text": "Bericht PGB",
+    "href": "https://www.pensioenfondspgb.nl/nieuws-en-blog-overzicht/2026/12-december/pensioenfonds-pgb-wil-op-1-juni-2027-overgaan-naar-het-nieuwe-pensioen/"
+   }
+  },
+  {
+   "date": "2027-06-01",
+   "title": "Pensioenfonds PGB stapt over naar het nieuwe stelsel",
+   "category": "Wtp-transitie",
+   "type": "ingang",
+   "note": "Nieuwe beoogde overstapdatum na het uitstel van de overstap per 1 januari 2027.",
+   "edition": "/2026/week-51/",
+   "item": "pensioenfonds-pgb-kiest-1-juni-2027-als-nieuwe-overstapdatum",
+   "item_title": "Pensioenfonds PGB kiest 1 juni 2027 als nieuwe overstapdatum",
+   "source": {
+    "text": "Bericht PGB",
+    "href": "https://www.pensioenfondspgb.nl/nieuws-en-blog-overzicht/2026/12-december/pensioenfonds-pgb-wil-op-1-juni-2027-overgaan-naar-het-nieuwe-pensioen/"
    }
   },
   {
@@ -234,6 +338,20 @@
    }
   },
   {
+   "date": "2027-07-01",
+   "title": "Buy-in SPRH bij Achmea Pensioen- en Levensverzekeringen",
+   "category": "Wtp-transitie",
+   "type": "uitvoering",
+   "note": "Volgens de planning, na een positieve beoordeling door DNB, worden de verplichtingen van SPRH via een buy-in verzekerd.",
+   "edition": "/2026/week-51/",
+   "item": "sprh-draagt-pensioenen-via-buy-in-en-buy-out-over-aan-achmea-pensioen-en-levensv",
+   "item_title": "SPRH draagt pensioenen via buy-in en buy-out over aan Achmea Pensioen- en Levensverzekeringen",
+   "source": {
+    "text": "Persbericht Achmea",
+    "href": "https://nieuws.achmea.nl/pensioenfonds-voor-roeiers-in-het-rotterdamse-havengebied-meert-aan-bij-achmea/"
+   }
+  },
+  {
    "date": "2028-01-01",
    "title": "Einde wettelijke transitieperiode Wtp",
    "category": "Wtp-transitie",
@@ -248,6 +366,48 @@
    }
   },
   {
+   "date": "2028-01-01",
+   "title": "Buy-out SPRH en eenmalige verhoging van 5%",
+   "category": "Wtp-transitie",
+   "type": "uitvoering",
+   "note": "De buy-in wordt omgezet in een collectieve waardeoverdracht, deelnemers krijgen een eenmalige verhoging van 5% en het fonds wordt in 2028 opgeheven.",
+   "edition": "/2026/week-51/",
+   "item": "sprh-draagt-pensioenen-via-buy-in-en-buy-out-over-aan-achmea-pensioen-en-levensv",
+   "item_title": "SPRH draagt pensioenen via buy-in en buy-out over aan Achmea Pensioen- en Levensverzekeringen",
+   "source": {
+    "text": "Persbericht Achmea",
+    "href": "https://nieuws.achmea.nl/pensioenfonds-voor-roeiers-in-het-rotterdamse-havengebied-meert-aan-bij-achmea/"
+   }
+  },
+  {
+   "date": "2028-01-01",
+   "title": "Beoogde overdracht Appa-pensioenen aan ABP",
+   "category": "Wetgeving",
+   "type": "ingang",
+   "note": "Streefdatum voor het onderbrengen van de pensioenen van politieke ambtsdragers bij ABP.",
+   "edition": "/2026/week-51/",
+   "item": "appa-pensioenen-per-1-januari-2027-met-3-27-verhoogd-tijdelijke-regels-voor-2027",
+   "item_title": "Appa-pensioenen per 1 januari 2027 met 3,27% verhoogd, tijdelijke regels voor 2027",
+   "source": {
+    "text": "Nieuwsbericht BZK",
+    "href": "https://www.politiekeambtsdragers.nl/actueel/nieuws/2026/12/17/pensioenen-politieke-ambtsdragers-wat-verandert-er-in-2027"
+   }
+  },
+  {
+   "date": "2028-01-01",
+   "title": "Tijdelijke aanwijzing pensioengevend loon voorgaand jaar vervalt",
+   "category": "Wetgeving",
+   "type": "deadline",
+   "note": "Regelingen die uitgaan van het loon van het voorgaande kalenderjaar moeten uiterlijk op deze datum aan de wet voldoen (onderdeel 3.9 Verzamelbesluit pensioenen).",
+   "edition": "/2026/week-51/",
+   "item": "verzamelbesluit-pensioenen-tijdelijke-goedkeuringen-voor-de-transitie",
+   "item_title": "Verzamelbesluit pensioenen: tijdelijke goedkeuringen voor de transitie",
+   "source": {
+    "text": "Stcrt. 2026, 40994",
+    "href": "https://zoek.officielebekendmakingen.nl/stcrt-2026-40994.html"
+   }
+  },
+  {
    "date": "2028-04-01",
    "title": "Informatie bedrag ineens op Mijnpensioenoverzicht.nl",
    "category": "Toezicht",
@@ -256,6 +416,23 @@
    "source": {
     "text": "AFM Transitiebulletin december 2026",
     "href": "https://www.afm.nl/nl-nl/sector/actueel/2026/dec/tb-bedrag-ineens"
+   },
+   "edition": "/2026/week-51/",
+   "item": "afm-transitiebulletin-december-2026-collectieve-waardeoverdracht-tupo-en-bedrag-",
+   "item_title": "AFM Transitiebulletin december 2026: collectieve waardeoverdracht, TUPO en bedrag ineens"
+  },
+  {
+   "date": "2028-07-01",
+   "title": "Informatie bedrag ineens bij overgang per 1 januari 2028",
+   "category": "Toezicht",
+   "type": "deadline",
+   "note": "Voor regelingen die per 1 januari 2028 naar de Wtp overgaan, moet de informatie over het bedrag ineens uiterlijk op deze datum bij Stichting Pensioenregister zijn aangeleverd.",
+   "edition": "/2026/week-51/",
+   "item": "nader-rapport-bij-het-besluit-bedrag-ineens-informatie-via-mijnpensioenoverzicht",
+   "item_title": "Nader rapport bij het besluit bedrag ineens: informatie via Mijnpensioenoverzicht.nl vanaf 1 april 2028",
+   "source": {
+    "text": "Stcrt. 2026, 43795",
+    "href": "https://zoek.officielebekendmakingen.nl/stcrt-2026-43795.html"
    }
   },
   {

@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-21",
+ "bijgewerkt": "2026-12-25",
  "items": [
   {
    "date": "2026-12-29",
@@ -226,6 +226,20 @@
    }
   },
   {
+   "date": "2027-02-14",
+   "title": "Laatste dag aanvraag tegemoetkoming advieskosten verzekerde regeling",
+   "category": "Wtp-transitie",
+   "type": "deadline",
+   "note": "Werkgevers met een verzekerde regeling kunnen tot en met deze datum maximaal € 555 aanvragen voor de kosten van een Wtp-gecertificeerde pensioenadviseur.",
+   "edition": "/2026/week-24/",
+   "item": "tegemoetkoming-van-555-voor-advieskosten-bij-omzetten-verzekerde-regeling",
+   "item_title": "Tegemoetkoming van € 555 voor advieskosten bij omzetten verzekerde regeling",
+   "source": {
+    "text": "Werken aan ons pensioen",
+    "href": "https://www.werkenaanonspensioen.nl/actueel/nieuws/2026/06/11/tegemoetkoming-voor-werkgevers-van-euro555-advieskosten-bij-omzetten-verzekerde-regeling"
+   }
+  },
+  {
    "date": "2027-02-26",
    "title": "Transitierapportage verzekeraars en ppi's bij DNB",
    "category": "Toezicht",
@@ -405,6 +419,20 @@
    "source": {
     "text": "Stcrt. 2026, 40994",
     "href": "https://zoek.officielebekendmakingen.nl/stcrt-2026-40994.html"
+   }
+  },
+  {
+   "date": "2028-01-01",
+   "title": "Aangepaste performancetoets vrijstelling Wet Bpf 2000",
+   "category": "Bedrijfstakpensioenfondsen",
+   "type": "ingang",
+   "note": "De gewijzigde berekening van de performancetoets in de Regeling vrijstellingen Wet Bpf 2000 treedt in werking. Tot deze datum geldt de huidige toets.",
+   "edition": "/2026/week-15/",
+   "item": "regeling-vrijstellingen-wet-bpf-2000-performancetoets-aangepast-per-2028",
+   "item_title": "Regeling vrijstellingen Wet Bpf 2000: performancetoets aangepast per 2028",
+   "source": {
+    "text": "Stcrt. 2026, 13480",
+    "href": "https://zoek.officielebekendmakingen.nl/stcrt-2026-13480.html"
    }
   },
   {

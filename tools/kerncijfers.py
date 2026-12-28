@@ -175,7 +175,7 @@ def bouw_pdf():
 
     def voet(c, doc):
         c.saveState(); c.setFont(R, 8.5); c.setFillColor(GREY)
-        c.drawString(ML, 24, "Aan dit overzicht met fiscale en sociale cijfers kunnen geen rechten worden ontleend. (v) = voorlopig.")
+        c.drawString(ML, 24, "Aan dit overzicht met fiscale en sociale cijfers kunnen geen rechten worden ontleend." + (" (v) = voorlopig." if '(v)"' in json.dumps(DATA, ensure_ascii=False) else ""))
         c.drawRightString(A4[0] - ML, 24, "Pagina %d" % doc.page)
         c.restoreState()
 

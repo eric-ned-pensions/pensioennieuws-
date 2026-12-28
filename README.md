@@ -36,5 +36,7 @@ Andere alinea's in een rubriek gelden als toelichting. Het item-id voor directe 
 - Alle cijfers staan in `kerncijfers/data.json`. Pas alleen dat bestand aan en draai daarna `python3 tools/kerncijfers.py` (vereist reportlab). Het script maakt `kerncijfers/index.html` en de pdf opnieuw. De opmaak van de pagina staat in `tools/kerncijfers.css`.
 - Een bedrag dat eindigt op ` (v)` is voorlopig: de pagina toont het label "voorlopig", de pdf "(v)". Wordt een bedrag definitief, haal dan ` (v)` weg en pas de noot aan.
 - Werk bij elke wijziging `stand` bij, vul `bronnen` aan en voeg een regel toe aan `wijzigingen` (datum en wat er veranderde).
+- Maatstaf voor afronding en weergave is het eigen overzicht "Kerncijfers 2027" van Eric Frans: berekende bedragen worden naar boven afgerond op hele euro's (zo is de maximale jaarruimte 2027 € 35.373, 30% van (€ 137.800 min € 19.892) = € 35.372,40), en de CPI-mutatie wordt in twee decimalen getoond. Een verschil van € 1 met een andere bron die afkapt, is geen reden voor correctie of voor een vraag in de mail.
+- Bedragen die rechtstreeks volgen uit definitief vastgestelde AOW-bedragen (zoals de franchises 100/70 en 100/66,28) zijn definitief, ook als het CAP ze eerder voorlopig noemde.
 - Elke tabel heeft een id; de tabel is bereikbaar via `/kerncijfers/#t-<id>`. De zoekpagina doorzoekt de tabellen via `data.json`.
 - Voor een nieuw jaar: kopieer de opzet, pas `jaar`, `titel`, `pdf` en de kolommen aan en schuif de jaarkolommen een jaar op.

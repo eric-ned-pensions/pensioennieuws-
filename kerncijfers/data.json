@@ -4,14 +4,14 @@
  "titel": "Kerncijfers 2027",
  "ondertitel": "Fiscale en sociale kerncijfers, fiscale cijfers, uitkeringsbedragen en normbedragen per 1 januari 2027",
  "pdf": "Kerncijfers-2027.pdf",
- "toelichting": "Een bedrag met \"(v)\" is voorlopig: het CAP noemt het voorlopig, onder voorbehoud van de definitieve vaststelling van de AOW-uitkeringen. De cijfers voor 2027 zijn gecontroleerd aan de hand van de bronnen onderaan. De kolommen 2025 en 2026 zijn ter vergelijking opgenomen. Bedragen in euro's, jaarbedragen afgerond op hele euro's.",
+ "toelichting": "De cijfers voor 2027 zijn gecontroleerd aan de hand van de bronnen onderaan. De kolommen 2025 en 2026 zijn ter vergelijking opgenomen. Bedragen in euro's, jaarbedragen afgerond op hele euro's.",
  "secties": [
   {
    "id": "pensioen",
    "titel": "Pensioen (fiscaal)",
    "pdf_kop": "Kerncijfers 2027",
    "pdf_onderkop": "Fiscale en sociale kerncijfers voor pensioen en arbeidsvoorwaarden",
-   "intro": "Bedragen uit CAP V&A 26-008 van 11 december 2026.",
+   "intro": "Bedragen uit CAP V&A 26-008 van 11 december 2026 en de Bijstellingsregeling directe belastingen 2027 (Stcrt. 2026, 43889).",
    "tabellen": [
     {
      "id": "aow-franchise",
@@ -27,7 +27,7 @@
        "Franchise (100/70 AOW)",
        "19.795",
        "20.541",
-       "21.313 (v)"
+       "21.313"
       ],
       [
        "Minimale franchise middelloon- en beschikbare premieregelingen (100/75 AOW)",
@@ -39,11 +39,11 @@
        "Minimale franchise eindloonregelingen (100/66,28 AOW)",
        "20.905",
        "21.694",
-       "22.509 (v)"
+       "22.509"
       ]
      ],
      "noot": [
-      "(v) Voorlopig volgens CAP V&A 26-008 van 11 december 2026, onder voorbehoud van de definitieve vaststelling van de AOW-uitkeringen. De minimale franchise voor middelloon- en beschikbare premieregelingen (€ 19.892, art. 18a lid 3 Wet LB 1964) is definitief vastgesteld in de Bijstellingsregeling directe belastingen 2027 (Stcrt. 2026, 43889)."
+      "Definitief. De minimale franchise voor middelloon- en beschikbare premieregelingen (€ 19.892, art. 18a lid 3 Wet LB 1964) staat in de Bijstellingsregeling directe belastingen 2027 (Stcrt. 2026, 43889). De franchises van € 21.313 (100/70) en € 22.509 (100/66,28) volgen uit de definitieve AOW-bedragen per 1 januari 2027 (SZW, Uitkeringsbedragen per 1 januari 2027)."
      ]
     },
     {
@@ -289,14 +289,14 @@
      ],
      "rijen": [
       [
-       "Jaarmutatie CPI oktober voorafgaand jaar (bron CBS)",
-       "3,5%",
-       "3,1%",
-       "3,7%"
+       "CPI op basis van oktober-oktober (bron CBS)",
+       "3,55%",
+       "3,12%",
+       "3,71%"
       ]
      ],
      "noot": [
-      "Volgens CBS. Op basis van de indexcijfers (2025=100) bedraagt de mutatie oktober 2025 tot oktober 2026 3,71%."
+      "Mutatie van het CPI (2025=100) van oktober tot oktober volgens CBS."
      ]
     }
    ]
@@ -1546,6 +1546,10 @@
   {
    "datum": "2026-12-28",
    "tekst": "Minimale franchise middelloon- en beschikbare premieregelingen (€ 19.892), franchises art. 10aa UBLB 1965 (€ 15.883 en € 17.932) en maximum pensioengevend loon (€ 137.800) definitief gemaakt op basis van de Bijstellingsregeling directe belastingen 2027 (Stcrt. 2026, 43889) en het Belastingplan 2027 (Stb. 2026, 484). De franchises van € 21.313 en € 22.509 blijven voorlopig."
+  },
+  {
+   "datum": "2026-12-28",
+   "tekst": "Franchises van € 21.313 en € 22.509 niet langer voorlopig (afgeleid van de definitieve AOW-bedragen), CPI weergegeven in twee decimalen (3,55%, 3,12% en 3,71%), in lijn met het overzicht van Eric Frans."
   }
  ]
 }

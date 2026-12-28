@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-27",
+ "bijgewerkt": "2026-12-28",
  "items": [
   {
    "date": "2026-12-29",
@@ -181,6 +181,48 @@
    "source": {
     "text": "Stcrt. 2026, 40994",
     "href": "https://zoek.officielebekendmakingen.nl/stcrt-2026-40994.html"
+   }
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Nieuwe pensioenovereenkomst overheid en onderwijs (ABP)",
+   "category": "Wtp-transitie",
+   "type": "ingang",
+   "note": "Solidaire premieovereenkomst met een premie voor de inleg van 24,4% van het pensioengevend inkomen minus franchise in 2027.",
+   "edition": "/2026/week-52/",
+   "item": "nieuwe-pensioenovereenkomst-overheid-en-onderwijs-per-1-januari-2027-in-de-staat",
+   "item_title": "Nieuwe pensioenovereenkomst overheid en onderwijs per 1 januari 2027 in de Staatscourant",
+   "source": {
+    "text": "Stcrt. 2026, 45026",
+    "href": "https://zoek.officielebekendmakingen.nl/stcrt-2026-45026.html"
+   }
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Informatieplicht bij pensioen na de uiterste ingangsdatum",
+   "category": "Wetgeving",
+   "type": "ingang",
+   "note": "Artikel 4.1a Uitvoeringsregeling loonbelasting 2011 treedt in werking: de uitvoerder moet aannemelijk maken dat de gerechtigde is geïnformeerd of dat zoekacties zijn verricht.",
+   "edition": "/2026/week-52/",
+   "item": "eindejaarsregeling-2026-voorwaarden-voor-pensioen-dat-na-de-uiterste-ingangsdatu",
+   "item_title": "Eindejaarsregeling 2026: voorwaarden voor pensioen dat na de uiterste ingangsdatum ingaat",
+   "source": {
+    "text": "Stcrt. 2026, 43531",
+    "href": "https://zoek.officielebekendmakingen.nl/stcrt-2026-43531.html"
+   }
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Pensioenrichtleeftijd Pensioenfonds Detailhandel naar 68 jaar",
+   "category": "Bedrijfstakpensioenfondsen",
+   "type": "ingang",
+   "note": "Werkgevers moeten de pensioenrichtleeftijd in de salarisadministratie op 68 jaar zetten om fouten in opbouw en premie te voorkomen.",
+   "edition": "/2026/week-52/",
+   "item": "pensioenfonds-detailhandel-pensioenrichtleeftijd-per-1-januari-2027-naar-68-jaar",
+   "item_title": "Pensioenfonds Detailhandel: pensioenrichtleeftijd per 1 januari 2027 naar 68 jaar",
+   "source": {
+    "text": "Bericht Pensioenfonds Detailhandel",
+    "href": "https://pensioenfondsdetailhandel.nl/nieuws/pensioenrichtleeftijd-naar-68-jaar-controleer-uw-salarissoftware"
    }
   },
   {
@@ -380,6 +422,34 @@
    }
   },
   {
+   "date": "2027-07-01",
+   "title": "Normeisen gelijkwaardige beloning Waadi, inclusief pensioen",
+   "category": "Wetgeving",
+   "type": "ingang",
+   "note": "Uitleners moeten een procedure hebben om het werkgeverspremiepercentage pensioen bij de inlener op te vragen.",
+   "edition": "/2026/week-52/",
+   "item": "normenkader-waadi-uitlener-moet-pensioenpremie-van-de-inlener-kunnen-opvragen",
+   "item_title": "Normenkader Waadi: uitlener moet pensioenpremie van de inlener kunnen opvragen",
+   "source": {
+    "text": "Stcrt. 2026, 45094",
+    "href": "https://zoek.officielebekendmakingen.nl/stcrt-2026-45094.html"
+   }
+  },
+  {
+   "date": "2027-12-31",
+   "title": "Peildatum financiële positie SPMS voor invaren",
+   "category": "Wtp-transitie",
+   "type": "peildatum",
+   "note": "De financiële positie op deze datum bepaalt de verdeling van het vermogen bij de overstap per 1 januari 2028.",
+   "edition": "/2026/week-52/",
+   "item": "spms-krijgt-groen-licht-van-dnb-voor-invaren-per-1-januari-2028",
+   "item_title": "SPMS krijgt groen licht van DNB voor invaren per 1 januari 2028",
+   "source": {
+    "text": "Bericht SPMS",
+    "href": "https://www.spms.nl/over-spms/nieuws/nieuwsoverzicht/2026/december/groen-licht-voor-overstap"
+   }
+  },
+  {
    "date": "2028-01-01",
    "title": "Einde wettelijke transitieperiode Wtp",
    "category": "Wtp-transitie",
@@ -464,6 +534,34 @@
    }
   },
   {
+   "date": "2028-01-01",
+   "title": "SPMS vaart in",
+   "category": "Wtp-transitie",
+   "type": "uitvoering",
+   "note": "DNB heeft ingestemd met het overzetten van alle pensioenen per deze datum.",
+   "edition": "/2026/week-52/",
+   "item": "spms-krijgt-groen-licht-van-dnb-voor-invaren-per-1-januari-2028",
+   "item_title": "SPMS krijgt groen licht van DNB voor invaren per 1 januari 2028",
+   "source": {
+    "text": "Bericht SPMS",
+    "href": "https://www.spms.nl/over-spms/nieuws/nieuwsoverzicht/2026/december/groen-licht-voor-overstap"
+   }
+  },
+  {
+   "date": "2028-01-01",
+   "title": "Beoogde overgang PMA naar PFZW",
+   "category": "Wtp-transitie",
+   "type": "uitvoering",
+   "note": "PMA wil per deze datum aansluiten bij PFZW en gelijktijdig invaren, onder voorbehoud van de beoordeling door DNB.",
+   "edition": "/2026/week-52/",
+   "item": "pma-wil-per-1-januari-2028-aansluiten-bij-pfzw-besturen-en-leden-stemmen-in",
+   "item_title": "PMA wil per 1 januari 2028 aansluiten bij PFZW, besturen en leden stemmen in",
+   "source": {
+    "text": "Bericht PFZW",
+    "href": "https://www.pfzw.nl/over-pfzw/nieuws/pensioenfonds-medewerkers-apotheken-wil-aansluiten-bij-pfzw.html"
+   }
+  },
+  {
    "date": "2028-04-01",
    "title": "Informatie bedrag ineens op Mijnpensioenoverzicht.nl",
    "category": "Toezicht",
@@ -489,6 +587,20 @@
    "source": {
     "text": "Stcrt. 2026, 43795",
     "href": "https://zoek.officielebekendmakingen.nl/stcrt-2026-43795.html"
+   }
+  },
+  {
+   "date": "2028-10-26",
+   "title": "Nieuw verzoek representativiteit schildersbedrijf",
+   "category": "Bedrijfstakpensioenfondsen",
+   "type": "deadline",
+   "note": "Acht weken voor het verstrijken van twee jaar na de bekendmaking van 21 december 2026 vraagt de minister opnieuw om de representativiteit aan te tonen. De datum is berekend vanaf de uitgiftedatum.",
+   "edition": "/2026/week-52/",
+   "item": "schildersbedrijf-representativiteit-voor-voortzetting-verplichtstelling-niet-aan",
+   "item_title": "Schildersbedrijf: representativiteit voor voortzetting verplichtstelling niet aangetoond",
+   "source": {
+    "text": "Stcrt. 2026, 45602",
+    "href": "https://zoek.officielebekendmakingen.nl/stcrt-2026-45602.html"
    }
   },
   {

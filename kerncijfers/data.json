@@ -1,6 +1,6 @@
 {
  "jaar": 2027,
- "stand": "2026-12-18",
+ "stand": "2026-12-28",
  "titel": "Kerncijfers 2027",
  "ondertitel": "Fiscale en sociale kerncijfers, fiscale cijfers, uitkeringsbedragen en normbedragen per 1 januari 2027",
  "pdf": "Kerncijfers-2027.pdf",
@@ -33,7 +33,7 @@
        "Minimale franchise middelloon- en beschikbare premieregelingen (100/75 AOW)",
        "18.475",
        "19.172",
-       "19.892 (v)"
+       "19.892"
       ],
       [
        "Minimale franchise eindloonregelingen (100/66,28 AOW)",
@@ -43,7 +43,7 @@
       ]
      ],
      "noot": [
-      "(v) Voorlopig volgens CAP V&A 26-008 van 11 december 2026, onder voorbehoud van de definitieve vaststelling van de AOW-uitkeringen."
+      "(v) Voorlopig volgens CAP V&A 26-008 van 11 december 2026, onder voorbehoud van de definitieve vaststelling van de AOW-uitkeringen. De minimale franchise voor middelloon- en beschikbare premieregelingen (€ 19.892, art. 18a lid 3 Wet LB 1964) is definitief vastgesteld in de Bijstellingsregeling directe belastingen 2027 (Stcrt. 2026, 43889)."
      ]
     },
     {
@@ -60,11 +60,11 @@
        "Maximum pensioengevend loon (art. 18ga Wet LB 1964)",
        "137.800",
        "137.800",
-       "137.800 (v)"
+       "137.800"
       ]
      ],
      "noot": [
-      "De aftoppingsgrens blijft volgens het Belastingplan 2027 bevroren tot en met 2032."
+      "De aftoppingsgrens blijft volgens het Belastingplan 2027 (Stb. 2026, 484, art. LVII) bevroren tot en met 2032. Het bedrag van € 137.800 voor 2027 is bevestigd in de Bijstellingsregeling directe belastingen 2027 (Stcrt. 2026, 43889)."
      ]
     },
     {
@@ -104,15 +104,15 @@
      "rijen": [
       [
        "Tot en met 27,216%",
-       "15.883 (v)"
+       "15.883"
       ],
       [
        "Meer dan 27,216% tot en met 28,608%",
-       "17.932 (v)"
+       "17.932"
       ]
      ],
      "noot": [
-      "Art. 10aa UBLB 1965. Voor leeftijdsafhankelijke premiestaffels onder het overgangsrecht gelden aparte grenzen per leeftijdsklasse, zie CAP V&A 26-008."
+      "Art. 10aa UBLB 1965, definitief vastgesteld in de Bijstellingsregeling directe belastingen 2027 (Stcrt. 2026, 43889). Voor leeftijdsafhankelijke premiestaffels onder het overgangsrecht gelden aparte grenzen per leeftijdsklasse, zie CAP V&A 26-008."
      ]
     }
    ]
@@ -1524,6 +1524,14 @@
   {
    "tekst": "AWVN: Overzicht veranderende wet- en regelgeving 2027 (drempelvrijstelling RVU)",
    "url": "https://www.awvn.nl/publicaties/overzicht-veranderende-wet-en-regelgeving-2027/"
+  },
+  {
+   "tekst": "Bijstellingsregeling directe belastingen 2027, Stcrt. 2026, 43889 (22 december 2026)",
+   "url": "https://zoek.officielebekendmakingen.nl/stcrt-2026-43889.html"
+  },
+  {
+   "tekst": "Belastingplan 2027, Stb. 2026, 484 (21 december 2026)",
+   "url": "https://zoek.officielebekendmakingen.nl/stb-2026-484.html"
   }
  ],
  "wijzigingen": [
@@ -1534,6 +1542,10 @@
   {
    "datum": "2026-12-18",
    "tekst": "Onderdeel \"Fiscale cijfers 2027\" toegevoegd (lijfrente, loonheffing, box 1, box 3, heffingskortingen en arbeidsvoorwaarden), gecontroleerd aan de hand van het Eindejaarsbericht van het ministerie van Financiën."
+  },
+  {
+   "datum": "2026-12-28",
+   "tekst": "Minimale franchise middelloon- en beschikbare premieregelingen (€ 19.892), franchises art. 10aa UBLB 1965 (€ 15.883 en € 17.932) en maximum pensioengevend loon (€ 137.800) definitief gemaakt op basis van de Bijstellingsregeling directe belastingen 2027 (Stcrt. 2026, 43889) en het Belastingplan 2027 (Stb. 2026, 484). De franchises van € 21.313 en € 22.509 blijven voorlopig."
   }
  ]
 }

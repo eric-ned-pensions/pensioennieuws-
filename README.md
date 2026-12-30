@@ -6,6 +6,7 @@ Wekelijks pensioennieuwsoverzicht, gepubliceerd via Netlify op https://pensioenn
 - `/index.html`: het archief.
 - `/assets/site.js`: gedeeld script, door elke editie en het archief geladen. Maakt rubrieken inklapbaar (titels zichtbaar, samenvatting via "lees meer"), voegt een zoekbalk en navigatie toe en opent een item via `#id`. Zonder JavaScript blijft elke pagina volledig leesbaar.
 - `/zoeken/`: zoekt in alle edities die in het archief staan. Er is geen aparte index nodig.
+- `/jaaroverzicht/`: het jaaroverzicht pensioenen 2026 per thema, met de pdf `Jaaroverzicht-pensioenen-2026.pdf` om te downloaden.
 - `/agenda/`: toont de data uit `/agenda/agenda.json` (deadlines, ingangsdata, peildata, geplande publicaties), met export naar de agenda (.ics).
 
 ## Opbouw van een item

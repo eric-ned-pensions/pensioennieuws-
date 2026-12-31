@@ -19,6 +19,16 @@ Elk nieuwsitem is één alinea in deze vorm, anders herkennen site.js en de zoek
 
 Andere alinea's in een rubriek gelden als toelichting. Het item-id voor directe links is de titel in kleine letters, zonder accenten, met andere tekens dan letters en cijfers vervangen door `-`, maximaal 80 tekens (zie `slug` in site.js). Een rubriek is bereikbaar via `#r-` plus de slug van de rubrieknaam zonder Romeins cijfer, bijvoorbeeld `#r-rechtspraak`.
 
+## Bronnen die niet worden gebruikt
+
+Activistische of ideologische websites zijn geen bron voor items of links, ook niet als secundaire bron. Dat geldt in elk geval voor:
+
+- Cultuur onder Vuur (cultuurondervuur.nl), een campagnewebsite van Stichting Civitas Christiana;
+- NieuwRechts (nieuwrechts.nl);
+- De Dagelijkse Standaard (dagelijksestandaard.nl).
+
+Een onderwerp dat alleen via zo'n site naar voren komt, wordt alleen opgenomen als een primaire bron of serieuze vakpers het bevestigt, en dan met die bron als link.
+
 ## Agenda
 
 `agenda/agenda.json` bevat `bijgewerkt` (JJJJ-MM-DD) en `items`, elk met `date`, `title`, `category` (Wetgeving, Toezicht, Wtp-transitie, Bedrijfstakpensioenfondsen of Rechtspraak), `type` (deadline, ingang, peildatum, publicatie of uitvoering), `note`, en waar mogelijk `edition` (bijvoorbeeld `/2026/week-50/`), `item` (het item-id) en `source` (`text`, `href`). Verstreken data blijven staan; de pagina toont ze onder "Verstreken data".

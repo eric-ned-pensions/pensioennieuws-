@@ -19,6 +19,10 @@ Elk nieuwsitem is één alinea in deze vorm, anders herkennen site.js en de zoek
 
 Andere alinea's in een rubriek gelden als toelichting. Het item-id voor directe links is de titel in kleine letters, zonder accenten, met andere tekens dan letters en cijfers vervangen door `-`, maximaal 80 tekens (zie `slug` in site.js). Een rubriek is bereikbaar via `#r-` plus de slug van de rubrieknaam zonder Romeins cijfer, bijvoorbeeld `#r-rechtspraak`.
 
+## Adviesbureaus en actuariële bureaus
+
+Publicaties van adviesbureaus en actuariële bureaus (zoals Bell, Mercer/Marsh en andere) mogen als nieuws worden opgenomen, met de naam van het bureau als bron, als het gaat om onderzoek, cijfers of analyses die voor de pensioenpraktijk relevant zijn (bijvoorbeeld dekkingsgraadramingen, kostenonderzoek, indexen en rapporten). Geen reclame of commerciële aanbiedingen en geen auteursnamen. "aeconsultancy" en "Pensioennavigator" worden niet genoemd.
+
 ## Bronnen die niet worden gebruikt
 
 Activistische of ideologische websites zijn geen bron voor items of links, ook niet als secundaire bron. Dat geldt in elk geval voor:

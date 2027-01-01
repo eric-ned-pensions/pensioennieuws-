@@ -21,7 +21,7 @@ Andere alinea's in een rubriek gelden als toelichting. Het item-id voor directe 
 
 ## Adviesbureaus en actuariële bureaus
 
-Publicaties van adviesbureaus en actuariële bureaus (zoals Bell, Mercer/Marsh en andere) mogen als nieuws worden opgenomen, met de naam van het bureau als bron, als het gaat om onderzoek, cijfers of analyses die voor de pensioenpraktijk relevant zijn (bijvoorbeeld dekkingsgraadramingen, kostenonderzoek, indexen en rapporten). Geen reclame of commerciële aanbiedingen en geen auteursnamen. "aeconsultancy" en "Pensioennavigator" worden niet genoemd.
+Publicaties van adviesbureaus en actuariële bureaus (zoals Bell, Mercer/Marsh en andere) mogen als nieuws worden opgenomen, met de naam van het bureau als bron, als het gaat om onderzoek, cijfers of analyses die voor de pensioenpraktijk relevant zijn (bijvoorbeeld dekkingsgraadramingen, kostenonderzoek, indexen en rapporten). Geen reclame of commerciële aanbiedingen. Auteursnamen van publicaties en artikelen (ook bij Financieel Actief, Pensioen & Praktijk en Dirkzwager) mogen worden genoemd, net als het bureau waar een auteur werkt. Privépersonen die partij zijn in een procedure worden niet bij naam genoemd. "aeconsultancy" en "Pensioennavigator" worden niet genoemd.
 
 ## Bronnen die niet worden gebruikt
 

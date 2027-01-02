@@ -1,6 +1,6 @@
 {
  "jaar": 2027,
- "stand": "2026-12-28",
+ "stand": "2027-01-02",
  "titel": "Kerncijfers 2027",
  "ondertitel": "Fiscale en sociale kerncijfers, fiscale cijfers, uitkeringsbedragen en normbedragen per 1 januari 2027",
  "pdf": "Kerncijfers-2027.pdf",
@@ -65,6 +65,25 @@
      ],
      "noot": [
       "De aftoppingsgrens blijft volgens het Belastingplan 2027 (Stb. 2026, 484, art. LVII) bevroren tot en met 2032. Het bedrag van € 137.800 voor 2027 is bevestigd in de Bijstellingsregeling directe belastingen 2027 (Stcrt. 2026, 43889)."
+     ]
+    },
+    {
+     "id": "afkoopgrens",
+     "titel": "Afkoopgrens klein pensioen",
+     "kop": [
+      "",
+      "2026",
+      "2027"
+     ],
+     "rijen": [
+      [
+       "Afkoopgrens ouderdomspensioen per jaar (art. 66 Pensioenwet)",
+       "632,63",
+       "656,10"
+      ]
+     ],
+     "noot": [
+      "Een ouderdomspensioen onder deze grens mag bij pensioeningang met instemming van de gerechtigde worden afgekocht. Het bedrag voor 2027 staat in de mededeling van SZW van 17 december 2026 (Stcrt. 2026, 45674) en is geïndexeerd met de CPI van oktober 2025 tot oktober 2026."
      ]
     },
     {
@@ -1532,6 +1551,10 @@
   {
    "tekst": "Belastingplan 2027, Stb. 2026, 484 (21 december 2026)",
    "url": "https://zoek.officielebekendmakingen.nl/stb-2026-484.html"
+  },
+  {
+   "tekst": "SZW: gewijzigde bedragen per 1 januari 2027, waaronder de afkoopgrens klein pensioen, Stcrt. 2026, 45674 (28 december 2026)",
+   "url": "https://zoek.officielebekendmakingen.nl/stcrt-2026-45674.html"
   }
  ],
  "wijzigingen": [
@@ -1550,6 +1573,10 @@
   {
    "datum": "2026-12-28",
    "tekst": "Franchises van € 21.313 en € 22.509 niet langer voorlopig (afgeleid van de definitieve AOW-bedragen), CPI weergegeven in twee decimalen (3,55%, 3,12% en 3,71%), in lijn met het overzicht van Eric Frans."
+  },
+  {
+   "datum": "2027-01-02",
+   "tekst": "Tabel \"Afkoopgrens klein pensioen\" toegevoegd: € 632,63 (2026) en € 656,10 (2027), op basis van Stcrt. 2026, 45674."
   }
  ]
 }
